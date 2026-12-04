@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "prediction_date": "2026-12-02",
+  "ticker": "IREN",
+  "predicted": {
+    "support": 15.5,
+    "resistance": 16.5,
+    "band": [
+      14.94,
+      17.58
+    ],
+    "band_pct": 8.12,
+    "sentiment": "변동성 확대 가능성",
+    "spot": 16.26,
+    "expiry": "2026-12-04"
+  },
+  "actual": {
+    "open": 16.02,
+    "high": 17.17,
+    "low": 15.62,
+    "close": 16.3,
+    "return_pct": 1.75
+  },
+  "accuracy": {
+    "band": "PASS",
+    "support": "PASS",
+    "resistance": "HIT",
+    "direction": "SKIP",
+    "summary": "밴드 성공 / 지지 참고 OK / 저항선 돌파! (실제 고가 $17.17 ≥ 예상 $16.5) / 방향 채점제외(특수국면)",
+    "grade": {
+      "score": 96,
+      "grade": "A",
+      "passes": 3,
+      "fails": 0,
+      "skipped_unverified": 1
+    }
+  },
+  "missed_signals": [
+    "2026-12-04 만기 $21.5 CALL OI 대량 유입 (75 → 1,330, +1673.3%) → 결과: +1.8%",
+    "2026-12-11 PUT $16.5 V/OI 13.464 (극단) → 결과: +1.8%",
+    "2026-12-11 PUT $15.5 V/OI 7.412 (극단) → 결과: +1.8%"
+  ],
+  "lesson": "미결제약정(OI)이 하루 만에 크게 늘면 그 가격대를 최우선으로 언급 / 거래량/미결제 비율이 극단인 계약은 '샀는지/팔았는지' 해석과 함께 언급"
+}
