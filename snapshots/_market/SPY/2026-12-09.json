@@ -1,0 +1,24 @@
+{
+  "ticker": "SPY",
+  "date": "2026-12-09",
+  "regular_close": 723.1099853515625,
+  "spot": 723.1099853515625,
+  "regime": {
+    "available": true,
+    "regime": "sideways",
+    "regime_ko": "횡보",
+    "slope_pct": -4.83,
+    "drawdown_pct": -4.83,
+    "peak": 759.81,
+    "last": 723.11,
+    "ma": 730.62,
+    "below_ma": true,
+    "down_days_5": 3,
+    "flags": [],
+    "lookback": 20,
+    "ticker": "SPY",
+    "asof": "2026-12-09",
+    "spot": 723.1099853515625
+  },
+  "generated_at": "2026-12-09T18:51:54.947276+00:00"
+}
