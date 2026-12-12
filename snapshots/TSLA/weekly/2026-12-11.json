@@ -1,0 +1,136 @@
+{
+  "ticker": "TSLA",
+  "week_ending": "2026-12-11",
+  "week_start": "2026-12-07",
+  "generated_at": "2026-12-12T20:31:57",
+  "partial": true,
+  "prediction": {
+    "from_date": "2026-12-08",
+    "expiry": "2026-12-09",
+    "spot": 356.02,
+    "band_lower": 345.39,
+    "band_upper": 366.65,
+    "band_pct": 2.99,
+    "resistance": 400.0,
+    "support": 367.5,
+    "sentiment": "변동성 확대 가능성"
+  },
+  "actual_ohlc": {
+    "open": 370.81,
+    "high": 371.6,
+    "low": 343.6,
+    "close": 349.17,
+    "days": 5,
+    "return_pct": -5.84
+  },
+  "results": {
+    "band": {
+      "predicted": [
+        345.39,
+        366.65
+      ],
+      "actual": [
+        343.6,
+        371.6
+      ],
+      "contained": false,
+      "ratio": 1.32,
+      "score": 68,
+      "label": "과소평가 (실제 변동폭이 예상의 132%)"
+    },
+    "resistance": {
+      "predicted": 400.0,
+      "actual_high": 371.6,
+      "score": null,
+      "label": "저항 구간 미검증 (고가 $371.6, 예상 $400 미도달 · 7.1% 거리) — 실패가 아님",
+      "status": "UNVERIFIED"
+    },
+    "support": {
+      "predicted": 367.5,
+      "actual_low": 343.6,
+      "score": 0,
+      "label": "지지선 이탈 (실제 저가 $343.6 ≤ 예상 $367.5)",
+      "status": "FAIL"
+    },
+    "direction": {
+      "predicted_sentiment": "변동성 확대 가능성",
+      "weekly_return_pct": -5.84,
+      "match": null,
+      "score": null,
+      "status": "UNVERIFIED",
+      "label": "특수국면 채점제외 (변동성 확대 가능성, 일일 -5.8%) — |수익률|만으로 PASS하지 않음"
+    },
+    "grade": {
+      "score": 23,
+      "grade": "F",
+      "passes": 0,
+      "fails": 2,
+      "skipped_unverified": 2
+    }
+  },
+  "direction": {
+    "available": true,
+    "facts": {
+      "available": true,
+      "open": 356.02,
+      "close": 349.17,
+      "high": 356.02,
+      "low": 348.7,
+      "return_pct": -1.92,
+      "n_days": 4,
+      "start_regime": "횡보",
+      "end_regime": "하락추세",
+      "end_regime_code": "downtrend",
+      "end_drawdown_pct": -17.8,
+      "end_slope_pct": -7.64,
+      "end_below_ma": true,
+      "end_ma": 382.2,
+      "flipped": true,
+      "end_reg": {
+        "available": true,
+        "regime": "downtrend",
+        "regime_ko": "하락추세",
+        "slope_pct": -7.64,
+        "drawdown_pct": -17.8,
+        "peak": 424.76,
+        "last": 349.17,
+        "ma": 382.2,
+        "below_ma": true,
+        "down_days_5": 4,
+        "flags": [
+          "고점대비 -17.8%",
+          "최근5일 중 4일 약세"
+        ],
+        "lookback": 20
+      }
+    },
+    "freq": {
+      "available": false,
+      "n": 3,
+      "reason": "표본 3 < 8",
+      "fwd_days": 5,
+      "regime": "downtrend",
+      "dd_bucket": "dd10"
+    },
+    "spy": {
+      "available": true,
+      "regime": "downtrend",
+      "regime_ko": "하락추세",
+      "slope_pct": -6.51,
+      "drawdown_pct": -6.51,
+      "peak": 754.37,
+      "last": 705.29,
+      "ma": 725.29,
+      "below_ma": true,
+      "down_days_5": 2,
+      "flags": [],
+      "lookback": 20,
+      "ticker": "SPY",
+      "asof": "2026-12-11",
+      "spot": 705.2899780273438
+    },
+    "lessons": []
+  },
+  "narrative": "🧭 TSLA 주간 방향 · 2026-12-11\n\n① 이번 주 가격\n· 4일 · $356.02→$349.17 (-1.9%) · 고 $356.02 / 저 $348.7\n· 추세 전환: 횡보 → 하락추세\n\n② 시장 맥락\n· SPY: 하락추세 (기울기 -6.51%)\n· SPY도 하락 동조\n\n③ 방향 판단 (과거 동조건 빈도)\n· 표본 부족 (n=3) — 방향 판단 보류\n· 다만 현재 가격 레짐은 하락 쪽 — 반등 단정 금지\n\n④ 무효화 조건\n· 무효화: 종가가 20일 평균($382.2) 위에서 마감\n· 주의 지속: 고점 대비 낙폭이 -18%에서 더 확대\n\n⑤ 이번 주 옵션에서 확인된 것\n· 강한 옵션↔가격 매칭 기록 없음\n\n⚠️ 관측·빈도 기록 · 투자 조언 아님",
+  "narrative_source": "direction"
+}
