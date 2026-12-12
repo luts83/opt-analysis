@@ -15,18 +15,18 @@
     "expiry": "2026-12-11"
   },
   "actual": {
-    "open": 138.66,
-    "high": 145.99,
+    "open": 138.67,
+    "high": 146.9,
     "low": 136.6,
     "close": 144.76,
-    "return_pct": 4.4
+    "return_pct": 4.39
   },
   "accuracy": {
     "band": "FAIL",
     "support": "FAIL",
     "resistance": "HIT",
     "direction": "SKIP",
-    "summary": "밴드 실패 (부분 이탈 (실제/예상 변동폭 98%)) / 지지 실패 / 저항선 돌파! (실제 고가 $145.99 ≥ 예상 $142) / 방향 채점제외(특수국면)",
+    "summary": "밴드 실패 (부분 이탈 (실제/예상 변동폭 108%)) / 지지 실패 / 저항선 돌파! (실제 고가 $146.9 ≥ 예상 $142) / 방향 채점제외(특수국면)",
     "grade": {
       "score": 42,
       "grade": "F",
