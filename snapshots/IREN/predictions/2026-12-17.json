@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-17",
+  "prediction_date": "2026-12-15",
+  "ticker": "IREN",
+  "predicted": {
+    "support": 11.5,
+    "resistance": 12.0,
+    "band": [
+      10.52,
+      13.16
+    ],
+    "band_pct": 11.15,
+    "sentiment": "변동성 확대 가능성",
+    "spot": 11.84,
+    "expiry": "2026-12-18"
+  },
+  "actual": {
+    "open": 12.43,
+    "high": 12.93,
+    "low": 11.26,
+    "close": 12.29,
+    "return_pct": -1.13
+  },
+  "accuracy": {
+    "band": "PASS",
+    "support": "FAIL",
+    "resistance": "HIT",
+    "direction": "SKIP",
+    "summary": "밴드 성공 / 지지 실패 / 저항선 돌파! (실제 고가 $12.93 ≥ 예상 $12) / 방향 채점제외(특수국면)",
+    "grade": {
+      "score": 75,
+      "grade": "C+",
+      "passes": 2,
+      "fails": 1,
+      "skipped_unverified": 1
+    }
+  },
+  "missed_signals": [
+    "2026-12-18 PUT $9.5 V/OI 10.061 (극단) → 결과: -1.1%"
+  ],
+  "lesson": "거래량/미결제 비율이 극단인 계약은 '샀는지/팔았는지' 해석과 함께 언급 / 지지가 뚫리면 그 아래 다음 지지(풋 OI)를 같이 제시"
+}
