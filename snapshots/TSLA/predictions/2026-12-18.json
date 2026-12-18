@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-18",
+  "prediction_date": "2026-12-17",
+  "ticker": "TSLA",
+  "predicted": {
+    "support": 365.0,
+    "resistance": 380.0,
+    "band": [
+      358.93,
+      390.09
+    ],
+    "band_pct": 4.16,
+    "sentiment": "변동성 확대 가능성",
+    "spot": 374.51,
+    "expiry": "2026-12-18"
+  },
+  "actual": {
+    "open": 373.07,
+    "high": 381.11,
+    "low": 371.08,
+    "close": 376.03,
+    "return_pct": 0.79
+  },
+  "accuracy": {
+    "band": "PASS",
+    "support": "PASS",
+    "resistance": "HIT",
+    "direction": "SKIP",
+    "summary": "밴드 성공 / 지지 참고 OK / 저항선 돌파! (실제 고가 $381.11 ≥ 예상 $380) / 방향 채점제외(특수국면)",
+    "grade": {
+      "score": 96,
+      "grade": "A",
+      "passes": 3,
+      "fails": 0,
+      "skipped_unverified": 1
+    }
+  },
+  "missed_signals": [
+    "2026-12-21 만기 $275 PUT OI 대량 유입 (4 → 216, +5300.0%) → 결과: +0.8%",
+    "2026-12-18 CALL $362.5 V/OI 6.101 (극단) → 결과: +0.8%",
+    "2026-12-21 CALL $380 V/OI 5.975 (극단) → 결과: +0.8%",
+    "2026-12-21 PUT $367.5 V/OI 9.014 (극단) → 결과: +0.8%",
+    "2026-12-21 PUT $365 V/OI 5.456 (극단) → 결과: +0.8%"
+  ],
+  "lesson": "미결제약정(OI)이 하루 만에 크게 늘면 그 가격대를 최우선으로 언급 / 거래량/미결제 비율이 극단인 계약은 '샀는지/팔았는지' 해석과 함께 언급"
+}
