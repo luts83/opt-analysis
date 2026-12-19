@@ -1,0 +1,140 @@
+{
+  "ticker": "IREN",
+  "week_ending": "2026-12-18",
+  "week_start": "2026-12-14",
+  "generated_at": "2026-12-19T10:33:06",
+  "partial": true,
+  "prediction": {
+    "from_date": "2026-12-15",
+    "expiry": "2026-12-18",
+    "spot": 11.84,
+    "band_lower": 10.52,
+    "band_upper": 13.16,
+    "band_pct": 11.15,
+    "resistance": 70.0,
+    "support": 10.0,
+    "sentiment": "변동성 확대 가능성"
+  },
+  "actual_ohlc": {
+    "open": 12.02,
+    "high": 14.23,
+    "low": 11.07,
+    "close": 14.18,
+    "days": 5,
+    "return_pct": 18.02
+  },
+  "results": {
+    "band": {
+      "predicted": [
+        10.52,
+        13.16
+      ],
+      "actual": [
+        11.07,
+        14.23
+      ],
+      "contained": false,
+      "ratio": 1.2,
+      "score": 59,
+      "label": "부분 이탈 (실제/예상 변동폭 120%)"
+    },
+    "resistance": {
+      "predicted": 70.0,
+      "actual_high": 14.23,
+      "score": null,
+      "label": "저항 구간 미검증 (고가 $14.23, 예상 $70 미도달 · 79.7% 거리) — 실패가 아님",
+      "status": "UNVERIFIED"
+    },
+    "support": {
+      "predicted": 10.0,
+      "actual_low": 11.07,
+      "score": null,
+      "label": "지지 구간 미검증 (저가 $11.07가 예상 $10에 10.7% 여유 · 미도달) — 실패가 아님",
+      "status": "UNVERIFIED"
+    },
+    "direction": {
+      "predicted_sentiment": "변동성 확대 가능성",
+      "weekly_return_pct": 18.02,
+      "match": null,
+      "score": null,
+      "status": "UNVERIFIED",
+      "label": "특수국면 채점제외 (변동성 확대 가능성, 일일 +18.0%) — |수익률|만으로 PASS하지 않음"
+    },
+    "grade": {
+      "score": 35,
+      "grade": "F",
+      "passes": 0,
+      "fails": 1,
+      "skipped_unverified": 3
+    }
+  },
+  "direction": {
+    "available": true,
+    "facts": {
+      "available": true,
+      "open": 11.84,
+      "close": 13.19,
+      "high": 13.19,
+      "low": 11.84,
+      "return_pct": 11.4,
+      "n_days": 3,
+      "start_regime": "급락중",
+      "end_regime": "급락중",
+      "end_regime_code": "crash",
+      "end_drawdown_pct": -27.41,
+      "end_slope_pct": -27.41,
+      "end_below_ma": true,
+      "end_ma": 14.04,
+      "flipped": false,
+      "end_reg": {
+        "available": true,
+        "regime": "crash",
+        "regime_ko": "급락중",
+        "slope_pct": -27.41,
+        "drawdown_pct": -27.41,
+        "peak": 18.17,
+        "last": 13.19,
+        "ma": 14.04,
+        "below_ma": true,
+        "down_days_5": 3,
+        "flags": [
+          "고점대비 -27.4%",
+          "20일 기울기 -27.4%"
+        ],
+        "lookback": 20
+      }
+    },
+    "freq": {
+      "available": true,
+      "n": 37,
+      "fwd_days": 5,
+      "regime": "crash",
+      "dd_bucket": "dd20+",
+      "pct_down": 83.8,
+      "pct_up": 16.2,
+      "pct_flat": 0.0,
+      "avg_return_pct": -10.52,
+      "direction_hint": "하락 편향"
+    },
+    "spy": {
+      "available": true,
+      "regime": "sideways",
+      "regime_ko": "횡보",
+      "slope_pct": 0.46,
+      "drawdown_pct": -2.71,
+      "peak": 739.18,
+      "last": 719.14,
+      "ma": 717.51,
+      "below_ma": false,
+      "down_days_5": 2,
+      "flags": [],
+      "lookback": 20,
+      "ticker": "SPY",
+      "asof": "2026-12-17",
+      "spot": 719.1400146484375
+    },
+    "lessons": []
+  },
+  "narrative": "🧭 IREN 주간 방향 · 2026-12-18\n※ 부분 주간 데이터\n\n① 이번 주 가격\n· 3일 · $11.84→$13.19 (+11.4%) · 고 $13.19 / 저 $11.84\n· 레짐: 급락중 (기울기 -27.41% · 고점대비 -27.41%)\n\n② 시장 맥락\n· SPY: 횡보 (기울기 0.46%)\n· 동조 특이 없음\n\n③ 방향 판단 (과거 동조건 빈도)\n· 동일 레짐·낙폭 버킷 이후 5거래일: 하락 83.8% / 상승 16.2% (표본 37)\n· 평균 수익률 -10.5% → 하락 편향\n· ※ 과거 빈도이며 미래 확률이 아님\n\n④ 무효화 조건\n· 무효화: 종가가 20일 평균($14.04) 위에서 마감\n· 주의 지속: 고점 대비 낙폭이 -27%에서 더 확대\n\n⑤ 이번 주 옵션에서 확인된 것\n· 강한 옵션↔가격 매칭 기록 없음\n\n⚠️ 관측·빈도 기록 · 투자 조언 아님",
+  "narrative_source": "direction"
+}
