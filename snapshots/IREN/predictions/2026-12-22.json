@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-22",
+  "prediction_date": "2026-12-18",
+  "ticker": "IREN",
+  "predicted": {
+    "support": 10.0,
+    "resistance": 15.0,
+    "band": [
+      12.73,
+      15.63
+    ],
+    "band_pct": 10.23,
+    "sentiment": "변동성 확대 가능성",
+    "spot": 14.18,
+    "expiry": "2026-12-24"
+  },
+  "actual": {
+    "open": 14.65,
+    "high": 14.77,
+    "low": 12.94,
+    "close": 13.5,
+    "return_pct": -7.85
+  },
+  "accuracy": {
+    "band": "PASS",
+    "support": "UNVERIFIED",
+    "resistance": "NEAR",
+    "direction": "SKIP",
+    "summary": "밴드 성공 / 지지 미검증 / 저항선 근접 (고가가 예상의 98% 도달) / 방향 채점제외(특수국면)",
+    "grade": {
+      "score": 90,
+      "grade": "A-",
+      "passes": 2,
+      "fails": 0,
+      "skipped_unverified": 2
+    }
+  },
+  "missed_signals": [
+    "2027-01-15 만기 $4 CALL OI 대량 유입 (26 → 419, +1511.5%) → 결과: 상승 아닌 급락(-7.8%) · 콜 매도/헤지 물량 가능"
+  ],
+  "lesson": "미결제약정(OI)이 하루 만에 크게 늘면 그 가격대를 최우선으로 언급 / 급락일엔 C/P 상승을 강세로 읽지 말 것(반등 시도/양방향 베팅)"
+}
