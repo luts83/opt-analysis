@@ -450,6 +450,15 @@
       "si_change_pct": -4.06,
       "borrow_fee_pct": null,
       "price_change_pct": -1.36
+    },
+    {
+      "date": "2026-12-23",
+      "short_pct_float": 1.95,
+      "short_ratio_days": 1.74,
+      "shares_short": 63279086,
+      "si_change_pct": -4.06,
+      "borrow_fee_pct": null,
+      "price_change_pct": -0.61
     }
   ]
 }

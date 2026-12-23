@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-23",
+  "prediction_date": "2026-12-22",
+  "ticker": "IREN",
+  "predicted": {
+    "support": 12.5,
+    "resistance": 14.0,
+    "band": [
+      11.79,
+      14.09
+    ],
+    "band_pct": 8.89,
+    "sentiment": "변동성 확대 가능성",
+    "spot": 12.94,
+    "expiry": "2026-12-24"
+  },
+  "actual": {
+    "open": 12.99,
+    "high": 13.06,
+    "low": 12.0,
+    "close": 12.34,
+    "return_pct": -5.0
+  },
+  "accuracy": {
+    "band": "PASS",
+    "support": "FAIL",
+    "resistance": "UNVERIFIED",
+    "direction": "SKIP",
+    "summary": "밴드 성공 / 지지 실패 / 저항 구간 미검증 (고가 $13.06, 예상 $14 미도달 · 6.7% 거리) — 실패가 아님 / 방향 채점제외(특수국면)",
+    "grade": {
+      "score": 67,
+      "grade": "C-",
+      "passes": 1,
+      "fails": 1,
+      "skipped_unverified": 2
+    }
+  },
+  "missed_signals": [
+    "2026-12-24 PUT $14 V/OI 7.576 (극단) → 결과: 급락(-5.0%)",
+    "2026-12-24 PUT $13.5 V/OI 5.305 (극단) → 결과: 급락(-5.0%)",
+    "2026-12-24 CALL $14.5 V/OI 5.013 (극단) → 결과: 상승 아닌 급락(-5.0%) · 콜 매도/헤지 물량 가능"
+  ],
+  "lesson": "콜 V/OI 극단≠강세 — 급락 시 콜 매도 물량 가능성부터 검토 / 지지가 뚫리면 그 아래 다음 지지(풋 OI)를 같이 제시 / 급락일엔 C/P 상승을 강세로 읽지 말 것(반등 시도/양방향 베팅)"
+}
