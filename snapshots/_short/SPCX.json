@@ -471,12 +471,12 @@
     },
     {
       "date": "2026-12-25",
-      "short_pct_float": 2.3,
-      "short_ratio_days": 1.5,
-      "shares_short": 157505217,
-      "si_change_pct": 11.67,
+      "short_pct_float": 2.46,
+      "short_ratio_days": 1.67,
+      "shares_short": 168357444,
+      "si_change_pct": 22.83,
       "borrow_fee_pct": null,
-      "price_change_pct": 0.05
+      "price_change_pct": 0.15
     }
   ]
 }
