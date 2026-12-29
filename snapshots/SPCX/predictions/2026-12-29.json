@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-29",
+  "prediction_date": "2026-12-25",
+  "ticker": "SPCX",
+  "predicted": {
+    "support": 150.0,
+    "resistance": 160.0,
+    "band": [
+      152.5,
+      157.8
+    ],
+    "band_pct": 1.71,
+    "sentiment": "변동성 확대 가능성",
+    "spot": 155.15,
+    "expiry": "2026-12-28"
+  },
+  "actual": {
+    "open": 155.3,
+    "high": 156.75,
+    "low": 152.5,
+    "close": 154.47,
+    "return_pct": -0.53
+  },
+  "accuracy": {
+    "band": "PASS",
+    "support": "PASS",
+    "resistance": "UNVERIFIED",
+    "direction": "SKIP",
+    "summary": "밴드 성공 / 지지 참고 OK / 저항 구간 미검증 (고가 $156.75, 예상 $160 미도달 · 2.0% 거리) — 실패가 아님 / 방향 채점제외(특수국면)",
+    "grade": {
+      "score": 95,
+      "grade": "A",
+      "passes": 2,
+      "fails": 0,
+      "skipped_unverified": 2
+    }
+  },
+  "missed_signals": [
+    "2026-12-28 CALL $160 V/OI 21.751 (극단) → 결과: -0.5%",
+    "2026-12-28 CALL $157.5 V/OI 20.848 (극단) → 결과: -0.5%",
+    "2026-12-28 PUT $155 V/OI 81.537 (극단) → 결과: -0.5%",
+    "2026-12-28 PUT $157.5 V/OI 43.635 (극단) → 결과: -0.5%",
+    "2026-12-28 PUT $152.5 V/OI 11.77 (극단) → 결과: -0.5%"
+  ],
+  "lesson": "거래량/미결제 비율이 극단인 계약은 '샀는지/팔았는지' 해석과 함께 언급"
+}

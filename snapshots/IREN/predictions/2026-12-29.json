@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-29",
+  "prediction_date": "2026-12-25",
+  "ticker": "IREN",
+  "predicted": {
+    "support": 12.5,
+    "resistance": 14.0,
+    "band": [
+      12.48,
+      15.0
+    ],
+    "band_pct": 9.17,
+    "sentiment": "콜 거래 우세",
+    "spot": 13.74,
+    "expiry": "2026-12-31"
+  },
+  "actual": {
+    "open": 13.04,
+    "high": 14.07,
+    "low": 13.01,
+    "close": 13.97,
+    "return_pct": 7.13
+  },
+  "accuracy": {
+    "band": "PASS",
+    "support": "PASS",
+    "resistance": "HIT",
+    "direction": "PASS",
+    "summary": "밴드 성공 / 지지 참고 OK / 저항선 돌파! (실제 고가 $14.07 ≥ 예상 $14) / 방향 일치",
+    "grade": {
+      "score": 99,
+      "grade": "A",
+      "passes": 4,
+      "fails": 0,
+      "skipped_unverified": 0
+    }
+  },
+  "missed_signals": [],
+  "lesson": null
+}
