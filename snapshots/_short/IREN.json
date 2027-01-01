@@ -504,6 +504,15 @@
       "si_change_pct": 14.58,
       "borrow_fee_pct": null,
       "price_change_pct": -8.99
+    },
+    {
+      "date": "2027-01-01",
+      "short_pct_float": 32.39,
+      "short_ratio_days": 1.58,
+      "shares_short": 131980810,
+      "si_change_pct": 14.58,
+      "borrow_fee_pct": null,
+      "price_change_pct": -3.83
     }
   ]
 }
