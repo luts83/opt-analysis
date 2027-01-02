@@ -1,15 +1,15 @@
 {
   "ticker": "IREN",
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T13:34:32.931464+00:00",
-  "spot": 12.54,
+  "generated_at": "2027-01-02T12:06:34.994276+00:00",
+  "spot": 12.63,
   "previous_close": 13.04,
   "regular_close": 12.63,
   "extended_price": 12.54,
   "extended_vs_regular_pct": -0.71,
-  "session": "extended",
-  "market_session": "premarket",
-  "spot_source": "extended(premarket)",
+  "session": "regular",
+  "market_session": "closed",
+  "spot_source": "regular.close",
   "pre_market_price": null,
   "after_market_price": null,
   "expiries": {
@@ -25,7 +25,7 @@
           "ask": 12.0,
           "volume": 8,
           "openInterest": 39,
-          "impliedVolatility": 15.625000234375,
+          "impliedVolatility": 16.68750478515625,
           "voi": 0.205,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.27
@@ -39,7 +39,7 @@
           "ask": 10.4,
           "volume": 4,
           "openInterest": 1,
-          "impliedVolatility": 10.531253417968752,
+          "impliedVolatility": 11.265627958984375,
           "voi": 4.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.35
@@ -53,7 +53,7 @@
           "ask": 9.05,
           "volume": 3,
           "openInterest": 3,
-          "impliedVolatility": 4.062504921875,
+          "impliedVolatility": 4.343754570312499,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.53
@@ -67,7 +67,7 @@
           "ask": 8.05,
           "volume": 2,
           "openInterest": 7,
-          "impliedVolatility": 5.632815458984375,
+          "impliedVolatility": 6.023439970703125,
           "voi": 0.286,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.13
@@ -81,7 +81,7 @@
           "ask": 6.2,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 2.593753515625,
+          "impliedVolatility": 2.7656280859375,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.04
@@ -95,7 +95,7 @@
           "ask": 5.1,
           "volume": 5,
           "openInterest": 21,
-          "impliedVolatility": 2.0859422851562495,
+          "impliedVolatility": 2.2343794140624995,
           "voi": 0.238,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.27
@@ -109,7 +109,7 @@
           "ask": 4.45,
           "volume": 2,
           "openInterest": 2,
-          "impliedVolatility": 2.6250034375,
+          "impliedVolatility": 2.80469048828125,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.15
@@ -123,7 +123,7 @@
           "ask": 4.15,
           "volume": 16,
           "openInterest": 17,
-          "impliedVolatility": 1.1875040625,
+          "impliedVolatility": 1.2812535937499998,
           "voi": 0.941,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.36
@@ -137,7 +137,7 @@
           "ask": 3.6,
           "volume": 113,
           "openInterest": 1,
-          "impliedVolatility": 2.4179727050781246,
+          "impliedVolatility": 2.582034794921875,
           "voi": 113.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 3.44
@@ -151,7 +151,7 @@
           "ask": 2.95,
           "volume": 140,
           "openInterest": 972,
-          "impliedVolatility": 1.81640716796875,
+          "impliedVolatility": 1.9414065429687501,
           "voi": 0.144,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.02
@@ -165,7 +165,7 @@
           "ask": 2.45,
           "volume": 113,
           "openInterest": 15,
-          "impliedVolatility": 1.5625021874999998,
+          "impliedVolatility": 1.671876640625,
           "voi": 7.533,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.82
@@ -179,7 +179,7 @@
           "ask": 2.01,
           "volume": 104,
           "openInterest": 222,
-          "impliedVolatility": 1.0859420703125,
+          "impliedVolatility": 1.1640666796875,
           "voi": 0.468,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.33
@@ -193,7 +193,7 @@
           "ask": 1.47,
           "volume": 19,
           "openInterest": 5,
-          "impliedVolatility": 1.0273486132812502,
+          "impliedVolatility": 1.0976607617187502,
           "voi": 3.8,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.08
@@ -207,7 +207,7 @@
           "ask": 1.12,
           "volume": 526,
           "openInterest": 1209,
-          "impliedVolatility": 1.0312548437500002,
+          "impliedVolatility": 1.1015669921875002,
           "voi": 0.435,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.43
@@ -221,7 +221,7 @@
           "ask": 0.83,
           "volume": 2229,
           "openInterest": 468,
-          "impliedVolatility": 1.0078174609375,
+          "impliedVolatility": 1.0781296093750001,
           "voi": 4.763,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.06
@@ -235,7 +235,7 @@
           "ask": 0.6,
           "volume": 11311,
           "openInterest": 848,
-          "impliedVolatility": 1.01172369140625,
+          "impliedVolatility": 1.08203583984375,
           "voi": 13.338,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.75
@@ -249,7 +249,7 @@
           "ask": 0.43,
           "volume": 2862,
           "openInterest": 1216,
-          "impliedVolatility": 1.01172369140625,
+          "impliedVolatility": 1.08203583984375,
           "voi": 2.354,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.83
@@ -263,7 +263,7 @@
           "ask": 0.3,
           "volume": 3291,
           "openInterest": 2330,
-          "impliedVolatility": 1.01953615234375,
+          "impliedVolatility": 1.08984830078125,
           "voi": 1.412,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.52
@@ -277,7 +277,7 @@
           "ask": 0.21,
           "volume": 2013,
           "openInterest": 298,
-          "impliedVolatility": 1.0312548437500002,
+          "impliedVolatility": 1.1015669921875002,
           "voi": 6.755,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.37
@@ -291,7 +291,7 @@
           "ask": 0.15,
           "volume": 2346,
           "openInterest": 4460,
-          "impliedVolatility": 1.05078599609375,
+          "impliedVolatility": 1.125004375,
           "voi": 0.526,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.3
@@ -305,7 +305,7 @@
           "ask": 0.12,
           "volume": 2003,
           "openInterest": 249,
-          "impliedVolatility": 1.0781296093750001,
+          "impliedVolatility": 1.15234798828125,
           "voi": 8.044,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.83
@@ -319,7 +319,7 @@
           "ask": 0.08,
           "volume": 843,
           "openInterest": 2013,
-          "impliedVolatility": 1.0781296093750001,
+          "impliedVolatility": 1.15625421875,
           "voi": 0.419,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.25
@@ -333,7 +333,7 @@
           "ask": 0.07,
           "volume": 112,
           "openInterest": 163,
-          "impliedVolatility": 1.1484417578125,
+          "impliedVolatility": 1.2265663671875,
           "voi": 0.687,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.07
@@ -347,7 +347,7 @@
           "ask": 0.08,
           "volume": 664,
           "openInterest": 1899,
-          "impliedVolatility": 1.2421912890624998,
+          "impliedVolatility": 1.3281283593749997,
           "voi": 0.35,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.24
@@ -361,7 +361,7 @@
           "ask": 0.14,
           "volume": 54,
           "openInterest": 73,
-          "impliedVolatility": 1.4140654296875002,
+          "impliedVolatility": 1.5156274218749999,
           "voi": 0.74,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -375,7 +375,7 @@
           "ask": 0.06,
           "volume": 118,
           "openInterest": 1250,
-          "impliedVolatility": 1.3125034374999998,
+          "impliedVolatility": 1.40625296875,
           "voi": 0.094,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -389,7 +389,7 @@
           "ask": 0.11,
           "volume": 19,
           "openInterest": 69,
-          "impliedVolatility": 1.484377578125,
+          "impliedVolatility": 1.5781271093749998,
           "voi": 0.275,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -403,7 +403,7 @@
           "ask": 0.14,
           "volume": 144,
           "openInterest": 433,
-          "impliedVolatility": 1.6328143359374998,
+          "impliedVolatility": 1.75000125,
           "voi": 0.333,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.25
@@ -417,7 +417,7 @@
           "ask": 0.04,
           "volume": 2,
           "openInterest": 141,
-          "impliedVolatility": 1.3906280468749999,
+          "impliedVolatility": 1.484377578125,
           "voi": 0.014,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -431,7 +431,7 @@
           "ask": 0.06,
           "volume": 105,
           "openInterest": 1376,
-          "impliedVolatility": 1.5468772656249998,
+          "impliedVolatility": 1.65625171875,
           "voi": 0.076,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.09
@@ -445,7 +445,7 @@
           "ask": 0.02,
           "volume": 27,
           "openInterest": 801,
-          "impliedVolatility": 1.4375028125,
+          "impliedVolatility": 1.5312523437499999,
           "voi": 0.034,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -459,7 +459,7 @@
           "ask": 0.11,
           "volume": 4,
           "openInterest": 1098,
-          "impliedVolatility": 1.984375078125,
+          "impliedVolatility": 2.1250046874999997,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -473,7 +473,7 @@
           "ask": 0.02,
           "volume": 13,
           "openInterest": 8952,
-          "impliedVolatility": 1.65625171875,
+          "impliedVolatility": 1.78125109375,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.1
@@ -487,7 +487,7 @@
           "ask": 0.29,
           "volume": 17,
           "openInterest": 70,
-          "impliedVolatility": 2.6562533593750004,
+          "impliedVolatility": 2.8359404101562498,
           "voi": 0.243,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.47
@@ -501,7 +501,7 @@
           "ask": 0.01,
           "volume": 1,
           "openInterest": 72,
-          "impliedVolatility": 1.75000125,
+          "impliedVolatility": 1.8125009374999999,
           "voi": 0.014,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -515,7 +515,7 @@
           "ask": 0.31,
           "volume": 4,
           "openInterest": 28,
-          "impliedVolatility": 2.93750265625,
+          "impliedVolatility": 3.1406271484375,
           "voi": 0.143,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -529,7 +529,7 @@
           "ask": 0.29,
           "volume": 3,
           "openInterest": 9,
-          "impliedVolatility": 3.00781498046875,
+          "impliedVolatility": 3.2109394726562495,
           "voi": 0.333,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.16
@@ -543,7 +543,7 @@
           "ask": 0.29,
           "volume": 40,
           "openInterest": 40,
-          "impliedVolatility": 3.1093772265624997,
+          "impliedVolatility": 3.3281266796874993,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 3.79
@@ -557,7 +557,7 @@
           "ask": 0.29,
           "volume": 3,
           "openInterest": 3,
-          "impliedVolatility": 3.2109394726562495,
+          "impliedVolatility": 3.43750140625,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.61
@@ -571,7 +571,7 @@
           "ask": 0.02,
           "volume": 1,
           "openInterest": 18,
-          "impliedVolatility": 2.2500043749999996,
+          "impliedVolatility": 2.43750390625,
           "voi": 0.056,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -585,7 +585,7 @@
           "ask": 0.09,
           "volume": 169,
           "openInterest": 169,
-          "impliedVolatility": 2.81250296875,
+          "impliedVolatility": 3.0000025,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 8.78
@@ -599,7 +599,7 @@
           "ask": 0.01,
           "volume": 1,
           "openInterest": 43,
-          "impliedVolatility": 2.2500043749999996,
+          "impliedVolatility": 2.3750040624999995,
           "voi": 0.023,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -615,7 +615,7 @@
           "ask": 0.02,
           "volume": 20,
           "openInterest": 10,
-          "impliedVolatility": 7.2500009375,
+          "impliedVolatility": 7.7500003125,
           "voi": 2.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.52
@@ -629,7 +629,7 @@
           "ask": 0.22,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 5.9687525390625,
+          "impliedVolatility": 6.37500203125,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.16
@@ -643,7 +643,7 @@
           "ask": 0.02,
           "volume": 8,
           "openInterest": 304,
-          "impliedVolatility": 3.2500018749999997,
+          "impliedVolatility": 3.50000125,
           "voi": 0.026,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.3
@@ -657,7 +657,7 @@
           "ask": 0.02,
           "volume": 12,
           "openInterest": 702,
-          "impliedVolatility": 2.68750328125,
+          "impliedVolatility": 2.8750028125,
           "voi": 0.017,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.02
@@ -671,7 +671,7 @@
           "ask": 0.02,
           "volume": 1,
           "openInterest": 70,
-          "impliedVolatility": 2.1875045312499997,
+          "impliedVolatility": 2.3125042187499996,
           "voi": 0.014,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -685,7 +685,7 @@
           "ask": 0.24,
           "volume": 4,
           "openInterest": 131,
-          "impliedVolatility": 2.7343781640625,
+          "impliedVolatility": 2.9218776953125003,
           "voi": 0.031,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.1
@@ -699,7 +699,7 @@
           "ask": 0.11,
           "volume": 11,
           "openInterest": 598,
-          "impliedVolatility": 1.859375703125,
+          "impliedVolatility": 1.984375078125,
           "voi": 0.018,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.25
@@ -713,7 +713,7 @@
           "ask": 0.03,
           "volume": 380,
           "openInterest": 149,
-          "impliedVolatility": 1.3125034374999998,
+          "impliedVolatility": 1.40625296875,
           "voi": 2.55,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.72
@@ -727,7 +727,7 @@
           "ask": 0.07,
           "volume": 62,
           "openInterest": 1396,
-          "impliedVolatility": 1.3203158984374999,
+          "impliedVolatility": 1.40625296875,
           "voi": 0.044,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.26
@@ -741,7 +741,7 @@
           "ask": 0.26,
           "volume": 97,
           "openInterest": 45,
-          "impliedVolatility": 1.5546897265624997,
+          "impliedVolatility": 1.6640641796875002,
           "voi": 2.156,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.15
@@ -755,7 +755,7 @@
           "ask": 0.08,
           "volume": 1249,
           "openInterest": 4172,
-          "impliedVolatility": 1.1328168359375002,
+          "impliedVolatility": 1.2109414453124998,
           "voi": 0.299,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.63
@@ -769,7 +769,7 @@
           "ask": 0.11,
           "volume": 785,
           "openInterest": 224,
-          "impliedVolatility": 1.0390673046875003,
+          "impliedVolatility": 1.11328568359375,
           "voi": 3.504,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.13
@@ -783,7 +783,7 @@
           "ask": 0.19,
           "volume": 669,
           "openInterest": 2340,
-          "impliedVolatility": 1.0351610742187503,
+          "impliedVolatility": 1.1054732226562503,
           "voi": 0.286,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.39
@@ -797,7 +797,7 @@
           "ask": 0.3,
           "volume": 592,
           "openInterest": 89,
-          "impliedVolatility": 1.0078174609375,
+          "impliedVolatility": 1.0781296093750001,
           "voi": 6.652,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.3
@@ -811,7 +811,7 @@
           "ask": 0.49,
           "volume": 4604,
           "openInterest": 1547,
-          "impliedVolatility": 1.015629921875,
+          "impliedVolatility": 1.0859420703125,
           "voi": 2.976,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.61
@@ -825,7 +825,7 @@
           "ask": 0.67,
           "volume": 4250,
           "openInterest": 948,
-          "impliedVolatility": 0.9765627343750001,
+          "impliedVolatility": 1.0429735351562504,
           "voi": 4.483,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.88
@@ -839,7 +839,7 @@
           "ask": 1.03,
           "volume": 4830,
           "openInterest": 1810,
-          "impliedVolatility": 1.01953615234375,
+          "impliedVolatility": 1.08984830078125,
           "voi": 2.669,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.58
@@ -853,7 +853,7 @@
           "ask": 1.35,
           "volume": 1565,
           "openInterest": 69,
-          "impliedVolatility": 0.9882813671875,
+          "impliedVolatility": 1.05859845703125,
           "voi": 22.681,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.76
@@ -867,7 +867,7 @@
           "ask": 1.72,
           "volume": 606,
           "openInterest": 433,
-          "impliedVolatility": 0.9804689453125001,
+          "impliedVolatility": 1.0468797656250002,
           "voi": 1.4,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.32
@@ -881,7 +881,7 @@
           "ask": 2.16,
           "volume": 148,
           "openInterest": 23,
-          "impliedVolatility": 1.01172369140625,
+          "impliedVolatility": 1.08203583984375,
           "voi": 6.435,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.2
@@ -895,7 +895,7 @@
           "ask": 2.93,
           "volume": 309,
           "openInterest": 335,
-          "impliedVolatility": 1.29297228515625,
+          "impliedVolatility": 1.3828155859374998,
           "voi": 0.922,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.18
@@ -909,7 +909,7 @@
           "ask": 3.4,
           "volume": 6,
           "openInterest": 4,
-          "impliedVolatility": 0.92187578125,
+          "impliedVolatility": 0.98437515625,
           "voi": 1.5,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -923,7 +923,7 @@
           "ask": 3.85,
           "volume": 16,
           "openInterest": 284,
-          "impliedVolatility": 1.1171919140625,
+          "impliedVolatility": 1.1953165234375,
           "voi": 0.056,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -937,7 +937,7 @@
           "ask": 4.5,
           "volume": 1,
           "openInterest": 6,
-          "impliedVolatility": 0.7500025,
+          "impliedVolatility": 0.8125018749999999,
           "voi": 0.167,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.0
@@ -951,7 +951,7 @@
           "ask": 4.65,
           "volume": 63,
           "openInterest": 139,
-          "impliedVolatility": 1.3203158984374999,
+          "impliedVolatility": 1.4140654296875002,
           "voi": 0.453,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.42
@@ -965,7 +965,7 @@
           "ask": 5.5,
           "volume": 2,
           "openInterest": 5,
-          "impliedVolatility": 2.6074253564453125,
+          "impliedVolatility": 2.7890655273437504,
           "voi": 0.4,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -979,7 +979,7 @@
           "ask": 5.9,
           "volume": 5,
           "openInterest": 68,
-          "impliedVolatility": 1.2500037499999999,
+          "impliedVolatility": 1.3437532812499997,
           "voi": 0.074,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -993,7 +993,7 @@
           "ask": 6.4,
           "volume": 1,
           "openInterest": 11,
-          "impliedVolatility": 2.6679720800781253,
+          "impliedVolatility": 2.85156537109375,
           "voi": 0.091,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.12
@@ -1007,7 +1007,7 @@
           "ask": 6.8,
           "volume": 1,
           "openInterest": 48,
-          "impliedVolatility": 1.7734386328124998,
+          "impliedVolatility": 1.8984380078125,
           "voi": 0.021,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -1021,7 +1021,7 @@
           "ask": 7.3,
           "volume": 1,
           "openInterest": 1,
-          "impliedVolatility": 2.68750328125,
+          "impliedVolatility": 2.8750028125,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.24
@@ -1035,7 +1035,7 @@
           "ask": 7.7,
           "volume": 7,
           "openInterest": 48,
-          "impliedVolatility": 2.57031607421875,
+          "impliedVolatility": 2.750003125,
           "voi": 0.146,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.13
@@ -1049,7 +1049,7 @@
           "ask": 8.7,
           "volume": 3,
           "openInterest": 42,
-          "impliedVolatility": 1.3125034374999998,
+          "impliedVolatility": 1.4375028125,
           "voi": 0.071,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.18
@@ -1063,7 +1063,7 @@
           "ask": 9.95,
           "volume": 1,
           "openInterest": 10,
-          "impliedVolatility": 2.3359416601562493,
+          "impliedVolatility": 2.49219126953125,
           "voi": 0.1,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.09
@@ -1077,7 +1077,7 @@
           "ask": 10.7,
           "volume": 2,
           "openInterest": 9,
-          "impliedVolatility": 3.06250234375,
+          "impliedVolatility": 3.27343931640625,
           "voi": 0.222,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.38
@@ -1091,7 +1091,7 @@
           "ask": 11.8,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 3.4414076464843752,
+          "impliedVolatility": 3.67968830078125,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.14
@@ -1105,7 +1105,7 @@
           "ask": 12.7,
           "volume": 2,
           "openInterest": 0,
-          "impliedVolatility": 2.328129179687499,
+          "impliedVolatility": 2.50000375,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.08
@@ -1119,7 +1119,7 @@
           "ask": 13.8,
           "volume": 4,
           "openInterest": 0,
-          "impliedVolatility": 3.7148444628906248,
+          "impliedVolatility": 3.972656318359375,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 1.1
@@ -1133,7 +1133,7 @@
           "ask": 14.9,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 4.062504921875,
+          "impliedVolatility": 4.343754570312499,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.05
@@ -1147,7 +1147,7 @@
           "ask": 15.8,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 3.9609375976562498,
+          "impliedVolatility": 4.23437970703125,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.23
@@ -1161,7 +1161,7 @@
           "ask": 17.05,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 2.8906277734375,
+          "impliedVolatility": 3.0937522656249996,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.13
@@ -1175,7 +1175,7 @@
           "ask": 17.85,
           "volume": 3,
           "openInterest": 0,
-          "impliedVolatility": 4.300785874023436,
+          "impliedVolatility": 4.597660502929687,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.3
@@ -1189,7 +1189,7 @@
           "ask": 18.9,
           "volume": 0,
           "openInterest": 0,
-          "impliedVolatility": 4.519535600585938,
+          "impliedVolatility": 4.832035209960937,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.0
@@ -1208,7 +1208,7 @@
           "ask": 12.0,
           "volume": 20,
           "openInterest": 111,
-          "impliedVolatility": 11.406252871093749,
+          "impliedVolatility": 11.812502617187501,
           "voi": 0.18,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.62
@@ -1222,7 +1222,7 @@
           "ask": 11.6,
           "volume": 7,
           "openInterest": 75,
-          "impliedVolatility": 11.46875283203125,
+          "impliedVolatility": 11.875002578125,
           "voi": 0.093,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 3.5
@@ -1236,7 +1236,7 @@
           "ask": 9.85,
           "volume": 2,
           "openInterest": 467,
-          "impliedVolatility": 5.117191103515625,
+          "impliedVolatility": 5.296878378906249,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.0
@@ -1250,7 +1250,7 @@
           "ask": 9.4,
           "volume": 2,
           "openInterest": 419,
-          "impliedVolatility": 3.593751015625,
+          "impliedVolatility": 3.718750703125,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -1264,7 +1264,7 @@
           "ask": 8.05,
           "volume": 301,
           "openInterest": 1223,
-          "impliedVolatility": 2.6406283984375003,
+          "impliedVolatility": 2.7343781640625,
           "voi": 0.246,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 107.5
@@ -1278,7 +1278,7 @@
           "ask": 6.85,
           "volume": 3,
           "openInterest": 204,
-          "impliedVolatility": 2.82031544921875,
+          "impliedVolatility": 2.9218776953125003,
           "voi": 0.015,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.36
@@ -1292,7 +1292,7 @@
           "ask": 5.95,
           "volume": 300,
           "openInterest": 907,
-          "impliedVolatility": 1.421877890625,
+          "impliedVolatility": 1.46875265625,
           "voi": 0.331,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 87.93
@@ -1306,7 +1306,7 @@
           "ask": 5.2,
           "volume": 1,
           "openInterest": 224,
-          "impliedVolatility": 1.3046909765624997,
+          "impliedVolatility": 1.3437532812499997,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -1320,7 +1320,7 @@
           "ask": 4.1,
           "volume": 201,
           "openInterest": 517,
-          "impliedVolatility": 1.4570339648437498,
+          "impliedVolatility": 1.5078149609375,
           "voi": 0.389,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 7.34
@@ -1334,7 +1334,7 @@
           "ask": 3.6,
           "volume": 37,
           "openInterest": 1,
-          "impliedVolatility": 1.0312548437500002,
+          "impliedVolatility": 1.0625046875000002,
           "voi": 37.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.93
@@ -1348,7 +1348,7 @@
           "ask": 3.0,
           "volume": 28,
           "openInterest": 2641,
-          "impliedVolatility": 1.1015669921875002,
+          "impliedVolatility": 1.1367230664062502,
           "voi": 0.011,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.5
@@ -1362,7 +1362,7 @@
           "ask": 2.94,
           "volume": 9,
           "openInterest": 2,
-          "impliedVolatility": 1.2148476757812499,
+          "impliedVolatility": 1.2578162109375,
           "voi": 4.5,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -1376,7 +1376,7 @@
           "ask": 2.16,
           "volume": 226,
           "openInterest": 819,
-          "impliedVolatility": 1.08984830078125,
+          "impliedVolatility": 1.12891060546875,
           "voi": 0.276,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 3.54
@@ -1390,7 +1390,7 @@
           "ask": 2.03,
           "volume": 12,
           "openInterest": 15,
-          "impliedVolatility": 1.23047259765625,
+          "impliedVolatility": 1.2734411328124997,
           "voi": 0.8,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.16
@@ -1404,7 +1404,7 @@
           "ask": 1.54,
           "volume": 330,
           "openInterest": 8018,
-          "impliedVolatility": 1.11328568359375,
+          "impliedVolatility": 1.15234798828125,
           "voi": 0.041,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.94
@@ -1418,7 +1418,7 @@
           "ask": 1.22,
           "volume": 572,
           "openInterest": 311,
-          "impliedVolatility": 1.083988955078125,
+          "impliedVolatility": 1.12109814453125,
           "voi": 1.839,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.56
@@ -1432,7 +1432,7 @@
           "ask": 0.97,
           "volume": 5259,
           "openInterest": 6177,
-          "impliedVolatility": 1.0742233789062503,
+          "impliedVolatility": 1.111332568359375,
           "voi": 0.851,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 4.73
@@ -1446,7 +1446,7 @@
           "ask": 0.79,
           "volume": 784,
           "openInterest": 552,
-          "impliedVolatility": 1.05859845703125,
+          "impliedVolatility": 1.0957076464843751,
           "voi": 1.42,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.17
@@ -1460,7 +1460,7 @@
           "ask": 0.63,
           "volume": 7860,
           "openInterest": 15872,
-          "impliedVolatility": 1.09375453125,
+          "impliedVolatility": 1.1328168359375002,
           "voi": 0.495,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 4.87
@@ -1474,7 +1474,7 @@
           "ask": 0.49,
           "volume": 348,
           "openInterest": 788,
-          "impliedVolatility": 1.091801416015625,
+          "impliedVolatility": 1.1308637207031251,
           "voi": 0.442,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.5
@@ -1488,7 +1488,7 @@
           "ask": 0.4,
           "volume": 1940,
           "openInterest": 23132,
-          "impliedVolatility": 1.1035201074218752,
+          "impliedVolatility": 1.142582412109375,
           "voi": 0.084,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.98
@@ -1502,7 +1502,7 @@
           "ask": 0.33,
           "volume": 487,
           "openInterest": 637,
-          "impliedVolatility": 1.1171919140625,
+          "impliedVolatility": 1.15625421875,
           "voi": 0.765,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.69
@@ -1516,7 +1516,7 @@
           "ask": 0.28,
           "volume": 2012,
           "openInterest": 10300,
-          "impliedVolatility": 1.1328168359375002,
+          "impliedVolatility": 1.171879140625,
           "voi": 0.195,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.52
@@ -1530,7 +1530,7 @@
           "ask": 0.23,
           "volume": 642,
           "openInterest": 585,
-          "impliedVolatility": 1.15234798828125,
+          "impliedVolatility": 1.19141029296875,
           "voi": 1.097,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.48
@@ -1544,7 +1544,7 @@
           "ask": 0.18,
           "volume": 1564,
           "openInterest": 10365,
-          "impliedVolatility": 1.171879140625,
+          "impliedVolatility": 1.2148476757812499,
           "voi": 0.151,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.12
@@ -1558,7 +1558,7 @@
           "ask": 0.16,
           "volume": 292,
           "openInterest": 6669,
-          "impliedVolatility": 1.1679729101562502,
+          "impliedVolatility": 1.2109414453124998,
           "voi": 0.044,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.72
@@ -1572,7 +1572,7 @@
           "ask": 0.33,
           "volume": 266,
           "openInterest": 4115,
-          "impliedVolatility": 1.40625296875,
+          "impliedVolatility": 1.4570339648437498,
           "voi": 0.065,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.38
@@ -1586,7 +1586,7 @@
           "ask": 0.13,
           "volume": 3,
           "openInterest": 27,
-          "impliedVolatility": 1.1171919140625,
+          "impliedVolatility": 1.15625421875,
           "voi": 0.111,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -1600,7 +1600,7 @@
           "ask": 0.2,
           "volume": 10854,
           "openInterest": 3777,
-          "impliedVolatility": 1.359378203125,
+          "impliedVolatility": 1.40625296875,
           "voi": 2.874,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 23.02
@@ -1614,7 +1614,7 @@
           "ask": 0.36,
           "volume": 159,
           "openInterest": 56,
-          "impliedVolatility": 1.5859395703124997,
+          "impliedVolatility": 1.64453302734375,
           "voi": 2.839,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.57
@@ -1628,7 +1628,7 @@
           "ask": 0.13,
           "volume": 3269,
           "openInterest": 68512,
-          "impliedVolatility": 1.3867218164062498,
+          "impliedVolatility": 1.4375028125,
           "voi": 0.048,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.72
@@ -1642,7 +1642,7 @@
           "ask": 0.08,
           "volume": 25,
           "openInterest": 5003,
-          "impliedVolatility": 1.3515657421874998,
+          "impliedVolatility": 1.3984405078125,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.13
@@ -1656,7 +1656,7 @@
           "ask": 0.11,
           "volume": 122,
           "openInterest": 11037,
-          "impliedVolatility": 1.4921900390624998,
+          "impliedVolatility": 1.5468772656249998,
           "voi": 0.011,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.37
@@ -1670,7 +1670,7 @@
           "ask": 0.09,
           "volume": 13,
           "openInterest": 3378,
-          "impliedVolatility": 1.5625021874999998,
+          "impliedVolatility": 1.6171894140625,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -1684,7 +1684,7 @@
           "ask": 0.09,
           "volume": 214,
           "openInterest": 6473,
-          "impliedVolatility": 1.6015644921874999,
+          "impliedVolatility": 1.65625171875,
           "voi": 0.033,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.5
@@ -1698,7 +1698,7 @@
           "ask": 0.03,
           "volume": 147,
           "openInterest": 40961,
-          "impliedVolatility": 1.5156274218749999,
+          "impliedVolatility": 1.5625021874999998,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.82
@@ -1712,7 +1712,7 @@
           "ask": 0.29,
           "volume": 8,
           "openInterest": 5070,
-          "impliedVolatility": 2.128910927734375,
+          "impliedVolatility": 2.2031294921874993,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.48
@@ -1726,7 +1726,7 @@
           "ask": 0.1,
           "volume": 374,
           "openInterest": 6532,
-          "impliedVolatility": 1.859375703125,
+          "impliedVolatility": 1.9218753906250001,
           "voi": 0.057,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 7.04
@@ -1740,7 +1740,7 @@
           "ask": 0.09,
           "volume": 18,
           "openInterest": 1276,
-          "impliedVolatility": 1.8984380078125,
+          "impliedVolatility": 1.96875015625,
           "voi": 0.014,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.22
@@ -1754,7 +1754,7 @@
           "ask": 0.1,
           "volume": 18,
           "openInterest": 1663,
-          "impliedVolatility": 1.9609376953125,
+          "impliedVolatility": 2.031254921875,
           "voi": 0.011,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.25
@@ -1768,7 +1768,7 @@
           "ask": 0.03,
           "volume": 1180,
           "openInterest": 37170,
-          "impliedVolatility": 1.71875140625,
+          "impliedVolatility": 1.78125109375,
           "voi": 0.032,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 6.29
@@ -1782,7 +1782,7 @@
           "ask": 0.05,
           "volume": 2,
           "openInterest": 947,
-          "impliedVolatility": 1.9062504687500001,
+          "impliedVolatility": 1.96875015625,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.04
@@ -1796,7 +1796,7 @@
           "ask": 0.02,
           "volume": 73,
           "openInterest": 15575,
-          "impliedVolatility": 1.75000125,
+          "impliedVolatility": 1.8125009374999999,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.7
@@ -1810,7 +1810,7 @@
           "ask": 0.03,
           "volume": 2,
           "openInterest": 832,
-          "impliedVolatility": 1.875000625,
+          "impliedVolatility": 1.96875015625,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.65
@@ -1824,7 +1824,7 @@
           "ask": 0.01,
           "volume": 32,
           "openInterest": 18371,
-          "impliedVolatility": 1.75000125,
+          "impliedVolatility": 1.8125009374999999,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.93
@@ -1838,7 +1838,7 @@
           "ask": 0.01,
           "volume": 4,
           "openInterest": 11228,
-          "impliedVolatility": 1.875000625,
+          "impliedVolatility": 1.9375003125,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.4
@@ -1852,7 +1852,7 @@
           "ask": 0.01,
           "volume": 146,
           "openInterest": 83521,
-          "impliedVolatility": 1.9375003125,
+          "impliedVolatility": 2.000005,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.96
@@ -1866,7 +1866,7 @@
           "ask": 0.01,
           "volume": 11,
           "openInterest": 12365,
-          "impliedVolatility": 2.0625048437499998,
+          "impliedVolatility": 2.1250046874999997,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.05
@@ -1880,7 +1880,7 @@
           "ask": 0.01,
           "volume": 33,
           "openInterest": 13917,
-          "impliedVolatility": 2.1250046874999997,
+          "impliedVolatility": 2.2500043749999996,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.56
@@ -1894,7 +1894,7 @@
           "ask": 0.01,
           "volume": 2,
           "openInterest": 25135,
-          "impliedVolatility": 2.1875045312499997,
+          "impliedVolatility": 2.2500043749999996,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -1908,7 +1908,7 @@
           "ask": 0.01,
           "volume": 6,
           "openInterest": 79411,
-          "impliedVolatility": 2.2500043749999996,
+          "impliedVolatility": 2.3750040624999995,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.04
@@ -1922,7 +1922,7 @@
           "ask": 0.01,
           "volume": 5,
           "openInterest": 21337,
-          "impliedVolatility": 2.43750390625,
+          "impliedVolatility": 2.50000375,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.67
@@ -1936,7 +1936,7 @@
           "ask": 0.01,
           "volume": 6,
           "openInterest": 29443,
-          "impliedVolatility": 2.56250359375,
+          "impliedVolatility": 2.6250034375,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.63
@@ -1950,7 +1950,7 @@
           "ask": 0.01,
           "volume": 1,
           "openInterest": 16236,
-          "impliedVolatility": 2.6250034375,
+          "impliedVolatility": 2.750003125,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.18
@@ -1964,7 +1964,7 @@
           "ask": 0.01,
           "volume": 3,
           "openInterest": 21972,
-          "impliedVolatility": 2.750003125,
+          "impliedVolatility": 2.8750028125,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.06
@@ -1978,7 +1978,7 @@
           "ask": 0.01,
           "volume": 4,
           "openInterest": 13689,
-          "impliedVolatility": 2.8750028125,
+          "impliedVolatility": 3.0000025,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.89
@@ -1992,7 +1992,7 @@
           "ask": 0.01,
           "volume": 6,
           "openInterest": 18810,
-          "impliedVolatility": 2.93750265625,
+          "impliedVolatility": 3.0000025,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.51
@@ -2006,7 +2006,7 @@
           "ask": 0.01,
           "volume": 10,
           "openInterest": 4969,
-          "impliedVolatility": 3.0000025,
+          "impliedVolatility": 3.1250021875,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 4.0
@@ -2020,7 +2020,7 @@
           "ask": 0.01,
           "volume": 8,
           "openInterest": 6881,
-          "impliedVolatility": 3.1250021875,
+          "impliedVolatility": 3.2500018749999997,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 8.0
@@ -2034,7 +2034,7 @@
           "ask": 0.01,
           "volume": 41,
           "openInterest": 8040,
-          "impliedVolatility": 3.1250021875,
+          "impliedVolatility": 3.2500018749999997,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 5.35
@@ -2048,7 +2048,7 @@
           "ask": 0.01,
           "volume": 1,
           "openInterest": 18826,
-          "impliedVolatility": 3.2500018749999997,
+          "impliedVolatility": 3.3750015624999996,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.0
@@ -2062,7 +2062,7 @@
           "ask": 0.01,
           "volume": 1,
           "openInterest": 9381,
-          "impliedVolatility": 3.2500018749999997,
+          "impliedVolatility": 3.3750015624999996,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.67
@@ -2076,7 +2076,7 @@
           "ask": 0.01,
           "volume": 2,
           "openInterest": 58637,
-          "impliedVolatility": 3.3750015624999996,
+          "impliedVolatility": 3.50000125,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.2
@@ -2090,7 +2090,7 @@
           "ask": 0.13,
           "volume": 10,
           "openInterest": 999,
-          "impliedVolatility": 4.375004531249999,
+          "impliedVolatility": 4.5312543359375,
           "voi": 0.01,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.0
@@ -2104,7 +2104,7 @@
           "ask": 0.29,
           "volume": 4,
           "openInterest": 1014,
-          "impliedVolatility": 4.921878847656249,
+          "impliedVolatility": 5.0937536328125,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -2118,7 +2118,7 @@
           "ask": 0.01,
           "volume": 3,
           "openInterest": 1117,
-          "impliedVolatility": 3.50000125,
+          "impliedVolatility": 3.6250009375000003,
           "voi": 0.003,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.0
@@ -2132,7 +2132,7 @@
           "ask": 0.21,
           "volume": 2,
           "openInterest": 1317,
-          "impliedVolatility": 4.843753945312499,
+          "impliedVolatility": 5.007816240234375,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.0
@@ -2146,7 +2146,7 @@
           "ask": 0.21,
           "volume": 1,
           "openInterest": 3665,
-          "impliedVolatility": 4.898441376953125,
+          "impliedVolatility": 5.070316162109375,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.32
@@ -2160,7 +2160,7 @@
           "ask": 0.01,
           "volume": 1,
           "openInterest": 14274,
-          "impliedVolatility": 3.6250009375000003,
+          "impliedVolatility": 3.750000625,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -2176,7 +2176,7 @@
           "ask": 0.02,
           "volume": 7,
           "openInterest": 217,
-          "impliedVolatility": 5.250003437499999,
+          "impliedVolatility": 5.500003124999999,
           "voi": 0.032,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.5
@@ -2190,7 +2190,7 @@
           "ask": 0.02,
           "volume": 11,
           "openInterest": 251,
-          "impliedVolatility": 3.750000625,
+          "impliedVolatility": 3.93750015625,
           "voi": 0.044,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 7.86
@@ -2204,7 +2204,7 @@
           "ask": 0.02,
           "volume": 8,
           "openInterest": 11979,
-          "impliedVolatility": 3.0000025,
+          "impliedVolatility": 3.06250234375,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.91
@@ -2218,7 +2218,7 @@
           "ask": 0.02,
           "volume": 2,
           "openInterest": 397,
-          "impliedVolatility": 2.3750040624999995,
+          "impliedVolatility": 2.50000375,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.07
@@ -2232,7 +2232,7 @@
           "ask": 0.01,
           "volume": 4,
           "openInterest": 29679,
-          "impliedVolatility": 1.8125009374999999,
+          "impliedVolatility": 1.875000625,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.13
@@ -2246,7 +2246,7 @@
           "ask": 0.02,
           "volume": 9,
           "openInterest": 1794,
-          "impliedVolatility": 1.5937520312499998,
+          "impliedVolatility": 1.65625171875,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.15
@@ -2260,7 +2260,7 @@
           "ask": 0.04,
           "volume": 11,
           "openInterest": 11058,
-          "impliedVolatility": 1.46875265625,
+          "impliedVolatility": 1.5312523437499999,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -2274,7 +2274,7 @@
           "ask": 0.08,
           "volume": 2,
           "openInterest": 7886,
-          "impliedVolatility": 1.2734411328124997,
+          "impliedVolatility": 1.3203158984374999,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -2288,7 +2288,7 @@
           "ask": 0.11,
           "volume": 81,
           "openInterest": 44,
-          "impliedVolatility": 1.203128984375,
+          "impliedVolatility": 1.2421912890624998,
           "voi": 1.841,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.83
@@ -2302,7 +2302,7 @@
           "ask": 0.15,
           "volume": 94,
           "openInterest": 5724,
-          "impliedVolatility": 1.2695349023437497,
+          "impliedVolatility": 1.3125034374999998,
           "voi": 0.016,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -2316,7 +2316,7 @@
           "ask": 0.16,
           "volume": 68,
           "openInterest": 104,
-          "impliedVolatility": 1.109379453125,
+          "impliedVolatility": 1.1484417578125,
           "voi": 0.654,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.47
@@ -2330,7 +2330,7 @@
           "ask": 0.22,
           "volume": 1095,
           "openInterest": 29585,
-          "impliedVolatility": 1.1015669921875002,
+          "impliedVolatility": 1.140629296875,
           "voi": 0.037,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.96
@@ -2344,7 +2344,7 @@
           "ask": 0.33,
           "volume": 432,
           "openInterest": 2714,
-          "impliedVolatility": 1.111332568359375,
+          "impliedVolatility": 1.150394873046875,
           "voi": 0.159,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.0
@@ -2358,7 +2358,7 @@
           "ask": 0.45,
           "volume": 516,
           "openInterest": 6733,
-          "impliedVolatility": 1.1015669921875002,
+          "impliedVolatility": 1.140629296875,
           "voi": 0.077,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.6
@@ -2372,7 +2372,7 @@
           "ask": 0.63,
           "volume": 365,
           "openInterest": 1519,
-          "impliedVolatility": 1.0957076464843751,
+          "impliedVolatility": 1.1347699511718752,
           "voi": 0.24,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.8
@@ -2386,7 +2386,7 @@
           "ask": 0.8,
           "volume": 10208,
           "openInterest": 21449,
-          "impliedVolatility": 1.0722702636718753,
+          "impliedVolatility": 1.109379453125,
           "voi": 0.476,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 8.45
@@ -2400,7 +2400,7 @@
           "ask": 1.07,
           "volume": 1010,
           "openInterest": 538,
-          "impliedVolatility": 1.05859845703125,
+          "impliedVolatility": 1.0957076464843751,
           "voi": 1.877,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.52
@@ -2414,7 +2414,7 @@
           "ask": 1.3,
           "volume": 1405,
           "openInterest": 7506,
-          "impliedVolatility": 1.0546922265625,
+          "impliedVolatility": 1.08984830078125,
           "voi": 0.187,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.27
@@ -2428,7 +2428,7 @@
           "ask": 1.68,
           "volume": 193,
           "openInterest": 1242,
-          "impliedVolatility": 1.0742233789062503,
+          "impliedVolatility": 1.111332568359375,
           "voi": 0.155,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.23
@@ -2442,7 +2442,7 @@
           "ask": 2.0,
           "volume": 226,
           "openInterest": 5564,
-          "impliedVolatility": 1.0625046875000002,
+          "impliedVolatility": 1.1015669921875002,
           "voi": 0.041,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.29
@@ -2456,7 +2456,7 @@
           "ask": 2.57,
           "volume": 19,
           "openInterest": 2,
-          "impliedVolatility": 1.1757853710937498,
+          "impliedVolatility": 1.2168007910156249,
           "voi": 9.5,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.12
@@ -2470,7 +2470,7 @@
           "ask": 2.91,
           "volume": 354,
           "openInterest": 20171,
-          "impliedVolatility": 1.12109814453125,
+          "impliedVolatility": 1.162113564453125,
           "voi": 0.018,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.58
@@ -2484,7 +2484,7 @@
           "ask": 3.4,
           "volume": 2,
           "openInterest": 15,
-          "impliedVolatility": 0.99804689453125,
+          "impliedVolatility": 1.0332079589843752,
           "voi": 0.133,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -2498,7 +2498,7 @@
           "ask": 3.75,
           "volume": 35,
           "openInterest": 4920,
-          "impliedVolatility": 0.500005,
+          "impliedVolatility": 0.5312546875,
           "voi": 0.007,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -2512,7 +2512,7 @@
           "ask": 4.4,
           "volume": 1,
           "openInterest": 1,
-          "impliedVolatility": 1.22266013671875,
+          "impliedVolatility": 1.2656286718749998,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -2526,7 +2526,7 @@
           "ask": 4.8,
           "volume": 40,
           "openInterest": 12324,
-          "impliedVolatility": 0.79687703125,
+          "impliedVolatility": 0.8203142968749999,
           "voi": 0.003,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.68
@@ -2540,7 +2540,7 @@
           "ask": 5.3,
           "volume": 2,
           "openInterest": 12,
-          "impliedVolatility": 0.85937640625,
+          "impliedVolatility": 0.8906260937499999,
           "voi": 0.167,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.2
@@ -2554,7 +2554,7 @@
           "ask": 5.9,
           "volume": 4,
           "openInterest": 2798,
-          "impliedVolatility": 1.2265663671875,
+          "impliedVolatility": 1.2734411328124997,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -2568,7 +2568,7 @@
           "ask": 6.5,
           "volume": 2,
           "openInterest": 2,
-          "impliedVolatility": 1.2968785156249998,
+          "impliedVolatility": 1.3398470507812497,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.23
@@ -2582,7 +2582,7 @@
           "ask": 7.1,
           "volume": 20,
           "openInterest": 1414,
-          "impliedVolatility": 1.61328318359375,
+          "impliedVolatility": 1.671876640625,
           "voi": 0.014,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.47
@@ -2596,7 +2596,7 @@
           "ask": 7.3,
           "volume": 1,
           "openInterest": 1,
-          "impliedVolatility": 1.962890810546875,
+          "impliedVolatility": 2.031254921875,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.1
@@ -2610,7 +2610,7 @@
           "ask": 7.55,
           "volume": 18,
           "openInterest": 51747,
-          "impliedVolatility": 1.3437532812499997,
+          "impliedVolatility": 1.3906280468749999,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.24
@@ -2624,7 +2624,7 @@
           "ask": 8.65,
           "volume": 2,
           "openInterest": 748,
-          "impliedVolatility": 1.2265663671875,
+          "impliedVolatility": 1.2656286718749998,
           "voi": 0.003,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.35
@@ -2638,7 +2638,7 @@
           "ask": 9.85,
           "volume": 14,
           "openInterest": 20552,
-          "impliedVolatility": 1.703126484375,
+          "impliedVolatility": 1.765626171875,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.86
@@ -2652,7 +2652,7 @@
           "ask": 10.7,
           "volume": 3,
           "openInterest": 2409,
-          "impliedVolatility": 2.2382856542968748,
+          "impliedVolatility": 2.3164104589843744,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.58
@@ -2666,7 +2666,7 @@
           "ask": 11.7,
           "volume": 1,
           "openInterest": 1632,
-          "impliedVolatility": 1.625001875,
+          "impliedVolatility": 1.6796891015625,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.07
@@ -2680,7 +2680,7 @@
           "ask": 12.9,
           "volume": 18,
           "openInterest": 12229,
-          "impliedVolatility": 2.0546923632812497,
+          "impliedVolatility": 2.128910927734375,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.07
@@ -2694,7 +2694,7 @@
           "ask": 13.8,
           "volume": 1,
           "openInterest": 60,
-          "impliedVolatility": 2.712893842773437,
+          "impliedVolatility": 2.8085967285156253,
           "voi": 0.017,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.18
@@ -2708,7 +2708,7 @@
           "ask": 14.7,
           "volume": 1,
           "openInterest": 3305,
-          "impliedVolatility": 1.859375703125,
+          "impliedVolatility": 1.9218753906250001,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.25
@@ -2722,7 +2722,7 @@
           "ask": 15.7,
           "volume": 2,
           "openInterest": 22,
-          "impliedVolatility": 1.9218753906250001,
+          "impliedVolatility": 1.9921875390625,
           "voi": 0.091,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.42
@@ -2736,7 +2736,7 @@
           "ask": 16.9,
           "volume": 1,
           "openInterest": 11,
-          "impliedVolatility": 1.8281258593749998,
+          "impliedVolatility": 1.890625546875,
           "voi": 0.091,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.39
@@ -2750,7 +2750,7 @@
           "ask": 17.75,
           "volume": 16,
           "openInterest": 34497,
-          "impliedVolatility": 2.1796920507812496,
+          "impliedVolatility": 2.2578168554687497,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.99
@@ -2764,7 +2764,7 @@
           "ask": 19.05,
           "volume": 2,
           "openInterest": 0,
-          "impliedVolatility": 2.5156287109374995,
+          "impliedVolatility": 2.60156599609375,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.17
@@ -2778,7 +2778,7 @@
           "ask": 19.75,
           "volume": 8,
           "openInterest": 5811,
-          "impliedVolatility": 2.4062539843749997,
+          "impliedVolatility": 2.49219126953125,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -2792,7 +2792,7 @@
           "ask": 20.8,
           "volume": 1,
           "openInterest": 1,
-          "impliedVolatility": 3.27343931640625,
+          "impliedVolatility": 3.3867202832031245,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -2806,7 +2806,7 @@
           "ask": 22.8,
           "volume": 37,
           "openInterest": 8031,
-          "impliedVolatility": 2.156254609375,
+          "impliedVolatility": 2.2343794140624995,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.54
@@ -2820,7 +2820,7 @@
           "ask": 24.9,
           "volume": 11,
           "openInterest": 14512,
-          "impliedVolatility": 2.2500043749999996,
+          "impliedVolatility": 2.328129179687499,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.04
@@ -2834,7 +2834,7 @@
           "ask": 28.05,
           "volume": 5,
           "openInterest": 2697,
-          "impliedVolatility": 2.5781285546875,
+          "impliedVolatility": 2.6718783203125005,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -2848,7 +2848,7 @@
           "ask": 29.9,
           "volume": 1,
           "openInterest": 194,
-          "impliedVolatility": 3.988281279296875,
+          "impliedVolatility": 4.12500484375,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.29
@@ -2862,7 +2862,7 @@
           "ask": 32.85,
           "volume": 12,
           "openInterest": 5,
-          "impliedVolatility": 4.042973696289062,
+          "impliedVolatility": 4.183598520507813,
           "voi": 2.4,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 5.0
@@ -2876,7 +2876,7 @@
           "ask": 34.8,
           "volume": 1,
           "openInterest": 185,
-          "impliedVolatility": 4.039067451171874,
+          "impliedVolatility": 4.179692275390625,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -2890,7 +2890,7 @@
           "ask": 37.75,
           "volume": 555,
           "openInterest": 1353,
-          "impliedVolatility": 3.1250021875,
+          "impliedVolatility": 3.2343769140624996,
           "voi": 0.41,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 9.34
@@ -2904,7 +2904,7 @@
           "ask": 42.7,
           "volume": 1,
           "openInterest": 4,
-          "impliedVolatility": 4.136723579101563,
+          "impliedVolatility": 4.2812546484375,
           "voi": 0.25,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.12
@@ -2918,7 +2918,7 @@
           "ask": 47.45,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 3.43750140625,
+          "impliedVolatility": 3.56250109375,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.0
@@ -2932,7 +2932,7 @@
           "ask": 52.7,
           "volume": 5,
           "openInterest": 12,
-          "impliedVolatility": 4.4570356787109375,
+          "impliedVolatility": 4.613285483398437,
           "voi": 0.417,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 3.0
@@ -2946,7 +2946,7 @@
           "ask": 58.05,
           "volume": 1,
           "openInterest": 3,
-          "impliedVolatility": 3.5312511718749997,
+          "impliedVolatility": 3.6406258984375004,
           "voi": 0.333,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.55
@@ -2974,7 +2974,7 @@
           "ask": 67.65,
           "volume": 8,
           "openInterest": 0,
-          "impliedVolatility": 4.7070353662109365,
+          "impliedVolatility": 4.871097661132811,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 3.69
@@ -3030,7 +3030,7 @@
           "ask": 87.45,
           "volume": 6,
           "openInterest": 0,
-          "impliedVolatility": 4.273442158203125,
+          "impliedVolatility": 4.421879472656249,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 3.27
@@ -3058,7 +3058,7 @@
           "ask": 97.7,
           "volume": 41,
           "openInterest": 0,
-          "impliedVolatility": 5.406253242187499,
+          "impliedVolatility": 5.597659252929686,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 5.35
@@ -3133,7 +3133,7 @@
           "ask": 12.1,
           "volume": 25,
           "openInterest": 34,
-          "impliedVolatility": 6.937501328125,
+          "impliedVolatility": 7.00000125,
           "voi": 0.735,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.62
@@ -3147,7 +3147,7 @@
           "ask": 11.55,
           "volume": 4,
           "openInterest": 4,
-          "impliedVolatility": 3.6093759765625,
+          "impliedVolatility": 3.6406258984375004,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.46
@@ -3161,7 +3161,7 @@
           "ask": 10.7,
           "volume": 16,
           "openInterest": 7,
-          "impliedVolatility": 4.894535131835937,
+          "impliedVolatility": 4.9453163183593745,
           "voi": 2.286,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.68
@@ -3175,7 +3175,7 @@
           "ask": 9.85,
           "volume": 16,
           "openInterest": 60,
-          "impliedVolatility": 2.1250046874999997,
+          "impliedVolatility": 2.14844212890625,
           "voi": 0.267,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.08
@@ -3189,7 +3189,7 @@
           "ask": 8.05,
           "volume": 1,
           "openInterest": 62,
-          "impliedVolatility": 2.253910615234375,
+          "impliedVolatility": 2.2773480566406246,
           "voi": 0.016,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.61
@@ -3203,7 +3203,7 @@
           "ask": 7.25,
           "volume": 1,
           "openInterest": 255,
-          "impliedVolatility": 1.5917989160156247,
+          "impliedVolatility": 1.609376953125,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -3217,7 +3217,7 @@
           "ask": 6.5,
           "volume": 20,
           "openInterest": 47,
-          "impliedVolatility": 1.3886749316406248,
+          "impliedVolatility": 1.40234673828125,
           "voi": 0.426,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.35
@@ -3231,7 +3231,7 @@
           "ask": 5.25,
           "volume": 1,
           "openInterest": 82,
-          "impliedVolatility": 1.25390998046875,
+          "impliedVolatility": 1.2675817871093749,
           "voi": 0.012,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.33
@@ -3245,7 +3245,7 @@
           "ask": 4.5,
           "volume": 50,
           "openInterest": 218,
-          "impliedVolatility": 1.26172244140625,
+          "impliedVolatility": 1.2734411328124997,
           "voi": 0.229,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 6.13
@@ -3259,7 +3259,7 @@
           "ask": 3.7,
           "volume": 136,
           "openInterest": 258,
-          "impliedVolatility": 1.2763708056640621,
+          "impliedVolatility": 1.2890660546875,
           "voi": 0.527,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.57
@@ -3273,7 +3273,7 @@
           "ask": 3.25,
           "volume": 101,
           "openInterest": 144,
-          "impliedVolatility": 1.2441444042968748,
+          "impliedVolatility": 1.255863095703125,
           "voi": 0.701,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.07
@@ -3287,7 +3287,7 @@
           "ask": 2.6,
           "volume": 214,
           "openInterest": 6807,
-          "impliedVolatility": 1.2324257128906249,
+          "impliedVolatility": 1.2441444042968748,
           "voi": 0.031,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.5
@@ -3301,7 +3301,7 @@
           "ask": 2.12,
           "volume": 436,
           "openInterest": 3288,
-          "impliedVolatility": 1.2177773486328123,
+          "impliedVolatility": 1.23047259765625,
           "voi": 0.133,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.64
@@ -3315,7 +3315,7 @@
           "ask": 1.77,
           "volume": 369,
           "openInterest": 1315,
-          "impliedVolatility": 1.19922275390625,
+          "impliedVolatility": 1.2109414453124998,
           "voi": 0.281,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.19
@@ -3329,7 +3329,7 @@
           "ask": 1.44,
           "volume": 2195,
           "openInterest": 5519,
-          "impliedVolatility": 1.1953165234375,
+          "impliedVolatility": 1.2070352148437498,
           "voi": 0.398,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.84
@@ -3343,7 +3343,7 @@
           "ask": 1.18,
           "volume": 463,
           "openInterest": 4006,
-          "impliedVolatility": 1.1962930810546877,
+          "impliedVolatility": 1.2089883300781248,
           "voi": 0.116,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.35
@@ -3357,7 +3357,7 @@
           "ask": 1.0,
           "volume": 160,
           "openInterest": 3230,
-          "impliedVolatility": 1.1845743896484375,
+          "impliedVolatility": 1.1962930810546877,
           "voi": 0.05,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.13
@@ -3371,7 +3371,7 @@
           "ask": 0.82,
           "volume": 118,
           "openInterest": 2137,
-          "impliedVolatility": 1.1953165234375,
+          "impliedVolatility": 1.2080117724609374,
           "voi": 0.055,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -3385,7 +3385,7 @@
           "ask": 0.7,
           "volume": 34,
           "openInterest": 1985,
-          "impliedVolatility": 1.1953165234375,
+          "impliedVolatility": 1.2070352148437498,
           "voi": 0.017,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -3399,7 +3399,7 @@
           "ask": 0.58,
           "volume": 1572,
           "openInterest": 13465,
-          "impliedVolatility": 1.2070352148437498,
+          "impliedVolatility": 1.21875390625,
           "voi": 0.117,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.35
@@ -3413,7 +3413,7 @@
           "ask": 0.49,
           "volume": 20,
           "openInterest": 909,
-          "impliedVolatility": 1.1777384863281248,
+          "impliedVolatility": 1.189457177734375,
           "voi": 0.022,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -3427,7 +3427,7 @@
           "ask": 0.42,
           "volume": 54,
           "openInterest": 2733,
-          "impliedVolatility": 1.2236366943359376,
+          "impliedVolatility": 1.236331943359375,
           "voi": 0.02,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.04
@@ -3441,7 +3441,7 @@
           "ask": 0.36,
           "volume": 73,
           "openInterest": 1792,
-          "impliedVolatility": 1.23047259765625,
+          "impliedVolatility": 1.2421912890624998,
           "voi": 0.041,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.26
@@ -3455,7 +3455,7 @@
           "ask": 0.31,
           "volume": 17,
           "openInterest": 1129,
-          "impliedVolatility": 1.236331943359375,
+          "impliedVolatility": 1.2500037499999999,
           "voi": 0.015,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -3469,7 +3469,7 @@
           "ask": 0.26,
           "volume": 840,
           "openInterest": 9020,
-          "impliedVolatility": 1.2500037499999999,
+          "impliedVolatility": 1.2636755566406248,
           "voi": 0.093,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.3
@@ -3483,7 +3483,7 @@
           "ask": 0.31,
           "volume": 9,
           "openInterest": 892,
-          "impliedVolatility": 1.2109414453124998,
+          "impliedVolatility": 1.22266013671875,
           "voi": 0.01,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.04
@@ -3497,7 +3497,7 @@
           "ask": 0.28,
           "volume": 4,
           "openInterest": 677,
-          "impliedVolatility": 1.26172244140625,
+          "impliedVolatility": 1.2753942480468747,
           "voi": 0.006,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -3511,7 +3511,7 @@
           "ask": 0.45,
           "volume": 5,
           "openInterest": 933,
-          "impliedVolatility": 1.4277372363281249,
+          "impliedVolatility": 1.44140904296875,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -3525,7 +3525,7 @@
           "ask": 0.42,
           "volume": 4,
           "openInterest": 1282,
-          "impliedVolatility": 1.4472683886718751,
+          "impliedVolatility": 1.4609401953124999,
           "voi": 0.003,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -3539,7 +3539,7 @@
           "ask": 0.2,
           "volume": 471,
           "openInterest": 11820,
-          "impliedVolatility": 1.3320345898437496,
+          "impliedVolatility": 1.3457063964843747,
           "voi": 0.04,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.68
@@ -3553,7 +3553,7 @@
           "ask": 0.2,
           "volume": 4,
           "openInterest": 1130,
-          "impliedVolatility": 1.2734411328124997,
+          "impliedVolatility": 1.2890660546875,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -3567,7 +3567,7 @@
           "ask": 0.35,
           "volume": 2,
           "openInterest": 2086,
-          "impliedVolatility": 1.46875265625,
+          "impliedVolatility": 1.484377578125,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -3581,7 +3581,7 @@
           "ask": 0.18,
           "volume": 5,
           "openInterest": 557,
-          "impliedVolatility": 1.3203158984374999,
+          "impliedVolatility": 1.3320345898437496,
           "voi": 0.009,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.08
@@ -3595,7 +3595,7 @@
           "ask": 0.19,
           "volume": 2,
           "openInterest": 1083,
-          "impliedVolatility": 1.4140654296875002,
+          "impliedVolatility": 1.4296903515625,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -3609,7 +3609,7 @@
           "ask": 0.1,
           "volume": 1,
           "openInterest": 3228,
-          "impliedVolatility": 1.3789093554687497,
+          "impliedVolatility": 1.39453427734375,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.0
@@ -3623,7 +3623,7 @@
           "ask": 0.2,
           "volume": 1,
           "openInterest": 695,
-          "impliedVolatility": 1.43359658203125,
+          "impliedVolatility": 1.4492215039062502,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.0
@@ -3637,7 +3637,7 @@
           "ask": 0.19,
           "volume": 1,
           "openInterest": 9479,
-          "impliedVolatility": 1.4609401953124999,
+          "impliedVolatility": 1.4765651171875,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.0
@@ -3651,7 +3651,7 @@
           "ask": 0.13,
           "volume": 1,
           "openInterest": 582,
-          "impliedVolatility": 1.46484642578125,
+          "impliedVolatility": 1.48047134765625,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -3665,7 +3665,7 @@
           "ask": 0.12,
           "volume": 5,
           "openInterest": 696,
-          "impliedVolatility": 1.4921900390624998,
+          "impliedVolatility": 1.5078149609375,
           "voi": 0.007,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.44
@@ -3679,7 +3679,7 @@
           "ask": 0.1,
           "volume": 24,
           "openInterest": 4858,
-          "impliedVolatility": 1.4921900390624998,
+          "impliedVolatility": 1.5078149609375,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -3693,7 +3693,7 @@
           "ask": 0.13,
           "volume": 6,
           "openInterest": 679,
-          "impliedVolatility": 1.46875265625,
+          "impliedVolatility": 1.484377578125,
           "voi": 0.009,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -3707,7 +3707,7 @@
           "ask": 0.32,
           "volume": 100,
           "openInterest": 2457,
-          "impliedVolatility": 1.7695324023437498,
+          "impliedVolatility": 1.7890635546875,
           "voi": 0.041,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.67
@@ -3721,7 +3721,7 @@
           "ask": 0.1,
           "volume": 28,
           "openInterest": 2195,
-          "impliedVolatility": 1.54297103515625,
+          "impliedVolatility": 1.5585959570312498,
           "voi": 0.013,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -3735,7 +3735,7 @@
           "ask": 0.09,
           "volume": 40,
           "openInterest": 10652,
-          "impliedVolatility": 1.5781271093749998,
+          "impliedVolatility": 1.6015644921874999,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.04
@@ -3749,7 +3749,7 @@
           "ask": 0.06,
           "volume": 57,
           "openInterest": 3223,
-          "impliedVolatility": 1.5937520312499998,
+          "impliedVolatility": 1.609376953125,
           "voi": 0.018,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.82
@@ -3763,7 +3763,7 @@
           "ask": 0.11,
           "volume": 50,
           "openInterest": 5878,
-          "impliedVolatility": 1.8476570117187499,
+          "impliedVolatility": 1.8671881640625,
           "voi": 0.009,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.15
@@ -3777,7 +3777,7 @@
           "ask": 0.03,
           "volume": 91,
           "openInterest": 13961,
-          "impliedVolatility": 1.609376953125,
+          "impliedVolatility": 1.625001875,
           "voi": 0.007,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.34
@@ -3791,7 +3791,7 @@
           "ask": 0.05,
           "volume": 205,
           "openInterest": 6312,
-          "impliedVolatility": 1.765626171875,
+          "impliedVolatility": 1.78125109375,
           "voi": 0.032,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.12
@@ -3805,7 +3805,7 @@
           "ask": 0.08,
           "volume": 1,
           "openInterest": 2387,
-          "impliedVolatility": 1.9140629296875002,
+          "impliedVolatility": 1.9375003125,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -3819,7 +3819,7 @@
           "ask": 0.08,
           "volume": 3,
           "openInterest": 6477,
-          "impliedVolatility": 1.96875015625,
+          "impliedVolatility": 1.9921875390625,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -3833,7 +3833,7 @@
           "ask": 0.08,
           "volume": 9,
           "openInterest": 1791,
-          "impliedVolatility": 2.02344244140625,
+          "impliedVolatility": 2.0468798828125,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.81
@@ -3847,7 +3847,7 @@
           "ask": 0.05,
           "volume": 1,
           "openInterest": 1310,
-          "impliedVolatility": 1.96875015625,
+          "impliedVolatility": 1.984375078125,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.03
@@ -3861,7 +3861,7 @@
           "ask": 0.1,
           "volume": 1,
           "openInterest": 954,
-          "impliedVolatility": 2.1718795703125,
+          "impliedVolatility": 2.1875045312499997,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -3875,7 +3875,7 @@
           "ask": 0.08,
           "volume": 1,
           "openInterest": 2795,
-          "impliedVolatility": 2.156254609375,
+          "impliedVolatility": 2.1796920507812496,
           "voi": 0.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -3889,7 +3889,7 @@
           "ask": 0.1,
           "volume": 1,
           "openInterest": 1902,
-          "impliedVolatility": 2.2500043749999996,
+          "impliedVolatility": 2.2734418164062498,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.1
@@ -3905,7 +3905,7 @@
           "ask": 0.02,
           "volume": 200,
           "openInterest": 200,
-          "impliedVolatility": 2.8750028125,
+          "impliedVolatility": 2.93750265625,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 6.56
@@ -3919,7 +3919,7 @@
           "ask": 0.49,
           "volume": 1,
           "openInterest": 1,
-          "impliedVolatility": 3.718750703125,
+          "impliedVolatility": 3.750000625,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.8
@@ -3933,7 +3933,7 @@
           "ask": 0.07,
           "volume": 5,
           "openInterest": 5168,
-          "impliedVolatility": 1.9375003125,
+          "impliedVolatility": 1.953125234375,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.13
@@ -3947,7 +3947,7 @@
           "ask": 0.05,
           "volume": 5,
           "openInterest": 170,
-          "impliedVolatility": 1.484377578125,
+          "impliedVolatility": 1.5000025,
           "voi": 0.029,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.27
@@ -3961,7 +3961,7 @@
           "ask": 0.15,
           "volume": 927,
           "openInterest": 1014,
-          "impliedVolatility": 1.484377578125,
+          "impliedVolatility": 1.5000025,
           "voi": 0.914,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 10.6
@@ -3975,7 +3975,7 @@
           "ask": 0.29,
           "volume": 6,
           "openInterest": 588,
-          "impliedVolatility": 1.4765651171875,
+          "impliedVolatility": 1.4921900390624998,
           "voi": 0.01,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.1
@@ -3989,7 +3989,7 @@
           "ask": 0.35,
           "volume": 825,
           "openInterest": 972,
-          "impliedVolatility": 1.3671906640625,
+          "impliedVolatility": 1.3808624707031247,
           "voi": 0.849,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 2.77
@@ -4003,7 +4003,7 @@
           "ask": 0.45,
           "volume": 88,
           "openInterest": 2194,
-          "impliedVolatility": 1.2988316308593748,
+          "impliedVolatility": 1.3125034374999998,
           "voi": 0.04,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -4017,7 +4017,7 @@
           "ask": 0.7,
           "volume": 37,
           "openInterest": 5006,
-          "impliedVolatility": 1.26172244140625,
+          "impliedVolatility": 1.2734411328124997,
           "voi": 0.007,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.07
@@ -4031,7 +4031,7 @@
           "ask": 1.0,
           "volume": 203,
           "openInterest": 12171,
-          "impliedVolatility": 1.224613251953125,
+          "impliedVolatility": 1.236331943359375,
           "voi": 0.017,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -4045,7 +4045,7 @@
           "ask": 1.4,
           "volume": 639,
           "openInterest": 11015,
-          "impliedVolatility": 1.1787150439453122,
+          "impliedVolatility": 1.19141029296875,
           "voi": 0.058,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.57
@@ -4059,7 +4059,7 @@
           "ask": 1.85,
           "volume": 450,
           "openInterest": 6345,
-          "impliedVolatility": 1.1777384863281248,
+          "impliedVolatility": 1.1904337353515624,
           "voi": 0.071,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.28
@@ -4073,7 +4073,7 @@
           "ask": 2.45,
           "volume": 1203,
           "openInterest": 4986,
-          "impliedVolatility": 1.1777384863281248,
+          "impliedVolatility": 1.189457177734375,
           "voi": 0.241,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 1.48
@@ -4087,7 +4087,7 @@
           "ask": 3.1,
           "volume": 184,
           "openInterest": 3008,
-          "impliedVolatility": 1.162113564453125,
+          "impliedVolatility": 1.173832255859375,
           "voi": 0.061,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.28
@@ -4101,7 +4101,7 @@
           "ask": 3.75,
           "volume": 324,
           "openInterest": 6630,
-          "impliedVolatility": 1.1376996240234376,
+          "impliedVolatility": 1.1494183154296875,
           "voi": 0.049,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.5
@@ -4115,7 +4115,7 @@
           "ask": 4.45,
           "volume": 9,
           "openInterest": 2535,
-          "impliedVolatility": 1.1201215869140624,
+          "impliedVolatility": 1.1308637207031251,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -4129,7 +4129,7 @@
           "ask": 5.35,
           "volume": 1,
           "openInterest": 1845,
-          "impliedVolatility": 1.1328168359375002,
+          "impliedVolatility": 1.1445355273437499,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -4143,7 +4143,7 @@
           "ask": 6.2,
           "volume": 7,
           "openInterest": 3530,
-          "impliedVolatility": 1.1416058544921874,
+          "impliedVolatility": 1.15234798828125,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.14
@@ -4157,7 +4157,7 @@
           "ask": 7.2,
           "volume": 2,
           "openInterest": 2114,
-          "impliedVolatility": 1.1816447167968749,
+          "impliedVolatility": 1.193363408203125,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -4171,7 +4171,7 @@
           "ask": 7.9,
           "volume": 126,
           "openInterest": 5362,
-          "impliedVolatility": 1.1337933935546878,
+          "impliedVolatility": 1.1445355273437499,
           "voi": 0.023,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.67
@@ -4185,7 +4185,7 @@
           "ask": 9.0,
           "volume": 1,
           "openInterest": 1066,
-          "impliedVolatility": 1.1445355273437499,
+          "impliedVolatility": 1.15625421875,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.06
@@ -4199,7 +4199,7 @@
           "ask": 10.2,
           "volume": 1,
           "openInterest": 1488,
-          "impliedVolatility": 1.1875040625,
+          "impliedVolatility": 1.19922275390625,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -4213,7 +4213,7 @@
           "ask": 10.9,
           "volume": 2,
           "openInterest": 456,
-          "impliedVolatility": 1.1757853710937498,
+          "impliedVolatility": 1.1875040625,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.23
@@ -4227,7 +4227,7 @@
           "ask": 11.8,
           "volume": 1,
           "openInterest": 335,
-          "impliedVolatility": 1.1445355273437499,
+          "impliedVolatility": 1.15625421875,
           "voi": 0.003,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -4241,7 +4241,7 @@
           "ask": 12.7,
           "volume": 6,
           "openInterest": 4304,
-          "impliedVolatility": 1.087895185546875,
+          "impliedVolatility": 1.0976607617187502,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.07
@@ -4255,7 +4255,7 @@
           "ask": 14.0,
           "volume": 3,
           "openInterest": 367,
-          "impliedVolatility": 1.1328168359375002,
+          "impliedVolatility": 1.1445355273437499,
           "voi": 0.008,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.67
@@ -4269,7 +4269,7 @@
           "ask": 14.9,
           "volume": 2,
           "openInterest": 180,
-          "impliedVolatility": 1.1796916015624999,
+          "impliedVolatility": 1.19141029296875,
           "voi": 0.011,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.1
@@ -4283,7 +4283,7 @@
           "ask": 15.8,
           "volume": 1,
           "openInterest": 1479,
-          "impliedVolatility": 1.171879140625,
+          "impliedVolatility": 1.18359783203125,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.04
@@ -4297,7 +4297,7 @@
           "ask": 16.85,
           "volume": 1,
           "openInterest": 388,
-          "impliedVolatility": 1.09375453125,
+          "impliedVolatility": 1.1015669921875002,
           "voi": 0.003,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.13
@@ -4311,7 +4311,7 @@
           "ask": 18.0,
           "volume": 16,
           "openInterest": 3315,
-          "impliedVolatility": 1.1953165234375,
+          "impliedVolatility": 1.2070352148437498,
           "voi": 0.005,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.07
@@ -4325,7 +4325,7 @@
           "ask": 18.8,
           "volume": 1,
           "openInterest": 403,
-          "impliedVolatility": 1.71484517578125,
+          "impliedVolatility": 1.732423212890625,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.11
@@ -4339,7 +4339,7 @@
           "ask": 19.85,
           "volume": 1,
           "openInterest": 541,
-          "impliedVolatility": 1.1953165234375,
+          "impliedVolatility": 1.203128984375,
           "voi": 0.002,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.01
@@ -4353,7 +4353,7 @@
           "ask": 20.95,
           "volume": 3,
           "openInterest": 283,
-          "impliedVolatility": 1.3515657421874998,
+          "impliedVolatility": 1.3671906640625,
           "voi": 0.011,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.65
@@ -4367,7 +4367,7 @@
           "ask": 21.8,
           "volume": 2,
           "openInterest": 452,
-          "impliedVolatility": 1.3867218164062498,
+          "impliedVolatility": 1.3984405078125,
           "voi": 0.004,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.38
@@ -4381,7 +4381,7 @@
           "ask": 22.85,
           "volume": 2,
           "openInterest": 744,
-          "impliedVolatility": 1.3554719726562499,
+          "impliedVolatility": 1.37109689453125,
           "voi": 0.003,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -4395,7 +4395,7 @@
           "ask": 23.8,
           "volume": 1,
           "openInterest": 943,
-          "impliedVolatility": 1.900391123046875,
+          "impliedVolatility": 1.919922275390625,
           "voi": 0.001,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.02
@@ -4409,7 +4409,7 @@
           "ask": 25.1,
           "volume": 12,
           "openInterest": 941,
-          "impliedVolatility": 2.205082612304687,
+          "impliedVolatility": 2.2265669335937495,
           "voi": 0.013,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.04
@@ -4423,7 +4423,7 @@
           "ask": 26.25,
           "volume": 15,
           "openInterest": 65,
-          "impliedVolatility": 2.355472861328124,
+          "impliedVolatility": 2.3789103027343748,
           "voi": 0.231,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.36
@@ -4437,7 +4437,7 @@
           "ask": 27.15,
           "volume": 10,
           "openInterest": 0,
-          "impliedVolatility": 2.3105510986328124,
+          "impliedVolatility": 2.333988540039062,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.53
@@ -4451,7 +4451,7 @@
           "ask": 28.45,
           "volume": 4,
           "openInterest": 1390,
-          "impliedVolatility": 1.3125034374999998,
+          "impliedVolatility": 1.3203158984374999,
           "voi": 0.003,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -4465,7 +4465,7 @@
           "ask": 28.9,
           "volume": 1,
           "openInterest": 1,
-          "impliedVolatility": 2.156254609375,
+          "impliedVolatility": 2.177738930664062,
           "voi": 1.0,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.56
@@ -4479,7 +4479,7 @@
           "ask": 30.1,
           "volume": 1,
           "openInterest": 10,
-          "impliedVolatility": 1.7109389453125,
+          "impliedVolatility": 1.7265638671875,
           "voi": 0.1,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.19
@@ -4493,7 +4493,7 @@
           "ask": 33.35,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 2.6435580786132817,
+          "impliedVolatility": 2.669925200195313,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.48
@@ -4507,7 +4507,7 @@
           "ask": 38.05,
           "volume": 8,
           "openInterest": 24,
-          "impliedVolatility": 2.021489321289063,
+          "impliedVolatility": 2.042973642578125,
           "voi": 0.333,
           "openInterest_change_pct": 0.0,
           "volume_vs_avg_ratio": 0.05
@@ -4521,7 +4521,7 @@
           "ask": 42.7,
           "volume": 5,
           "openInterest": 0,
-          "impliedVolatility": 2.2656293359374997,
+          "impliedVolatility": 2.28906677734375,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.44
@@ -4535,7 +4535,7 @@
           "ask": 48.25,
           "volume": 1,
           "openInterest": 0,
-          "impliedVolatility": 2.908205854492188,
+          "impliedVolatility": 2.93750265625,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 0.0
@@ -4591,7 +4591,7 @@
           "ask": 67.7,
           "volume": 8,
           "openInterest": 0,
-          "impliedVolatility": 2.652347119140625,
+          "impliedVolatility": 2.67969080078125,
           "voi": null,
           "openInterest_change_pct": null,
           "volume_vs_avg_ratio": 1.21
@@ -4675,7 +4675,7 @@
     "call_put_volume_ratio": 1.817,
     "sentiment": "변동성 확대 가능성",
     "sentiment_raw": "콜 거래 우세",
-    "price_change_pct": -3.83,
+    "price_change_pct": -3.14,
     "sentiment_tags": [
       "변동성 확대 가능성"
     ],
@@ -4695,9 +4695,9 @@
           "call_last": 0.8,
           "put_last": 0.67,
           "straddle": 1.47,
-          "lower": 11.07,
-          "upper": 14.01,
-          "band_pct": 11.72
+          "lower": 11.16,
+          "upper": 14.1,
+          "band_pct": 11.64
         },
         "call_oi_clusters": [
           {
@@ -4735,9 +4735,9 @@
           "call_last": 1.2,
           "put_last": 0.98,
           "straddle": 2.18,
-          "lower": 10.36,
-          "upper": 14.72,
-          "band_pct": 17.38
+          "lower": 10.45,
+          "upper": 14.81,
+          "band_pct": 17.26
         },
         "call_oi_clusters": [
           {
@@ -4775,9 +4775,9 @@
           "call_last": 2.1,
           "put_last": 2.35,
           "straddle": 4.45,
-          "lower": 8.09,
-          "upper": 16.99,
-          "band_pct": 35.49
+          "lower": 8.18,
+          "upper": 17.08,
+          "band_pct": 35.23
         },
         "call_oi_clusters": [
           {
@@ -4996,7 +4996,21 @@
           "side": "support",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$12에 옵션 포지션이 많이 쌓여 있음 · OI 21,449 · 거래 10,208 · → 지지 후보 (단정 아님)",
-          "score": 0.6939,
+          "score": 0.6803,
+          "confirmed": false
+        },
+        {
+          "strike": 12.5,
+          "oi": 948,
+          "volume": 4250,
+          "voi": 4.483,
+          "type": "PUT",
+          "kind": "지지 후보",
+          "role": "support_candidate",
+          "side": "support",
+          "basis": "옵션 포지션/거래 집중",
+          "meaning": "$12.5에 옵션 포지션이 많이 쌓여 있음 · OI 948 · 거래 4,250 · → 지지 후보 (단정 아님)",
+          "score": 0.5119,
           "confirmed": false
         },
         {
@@ -5010,21 +5024,7 @@
           "side": "support",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$11.5에 옵션 포지션이 많이 쌓여 있음 · OI 89 · 거래 592 · → 지지 후보 (단정 아님)",
-          "score": 0.3426,
-          "confirmed": false
-        },
-        {
-          "strike": 11.0,
-          "oi": 2340,
-          "volume": 0,
-          "voi": null,
-          "type": "PUT",
-          "kind": "지지 후보",
-          "role": "support_candidate",
-          "side": "support",
-          "basis": "옵션 포지션/거래 집중",
-          "meaning": "$11에 옵션 포지션이 많이 쌓여 있음 · OI 2,340 · → 지지 후보 (단정 아님)",
-          "score": 0.1762,
+          "score": 0.3295,
           "confirmed": false
         }
       ],
@@ -5040,7 +5040,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$13에 옵션 포지션이 많이 쌓여 있음 · OI 6,177 · 거래 11,311 · → 돌파 실패 가능성 (단정 아님)",
-          "score": 0.7342,
+          "score": 0.749,
           "confirmed": true
         },
         {
@@ -5054,7 +5054,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$13에 옵션 포지션이 많이 쌓여 있음 · OI 1,810 · 거래 4,830 · → 돌파 실패 가능성 (단정 아님)",
-          "score": 0.4976,
+          "score": 0.5124,
           "confirmed": true
         },
         {
@@ -5068,7 +5068,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$14에 옵션 포지션이 많이 쌓여 있음 · OI 15,872 · 거래 7,860 · → 저항 후보 (단정 아님)",
-          "score": 0.4406,
+          "score": 0.4565,
           "confirmed": false
         }
       ],
@@ -5085,7 +5085,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$13에 옵션 포지션이 많이 쌓여 있음 · OI 6,177 · 거래 11,311 · → 돌파 실패 가능성 (단정 아님)",
-          "score": 0.7342,
+          "score": 0.749,
           "confirmed": true
         },
         {
@@ -5099,7 +5099,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$13에 옵션 포지션이 많이 쌓여 있음 · OI 1,810 · 거래 4,830 · → 돌파 실패 가능성 (단정 아님)",
-          "score": 0.4976,
+          "score": 0.5124,
           "confirmed": true
         }
       ],
@@ -5115,7 +5115,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$13에 옵션 포지션이 많이 쌓여 있음 · OI 6,177 · 거래 11,311 · → 돌파 실패 가능성 (단정 아님)",
-          "score": 0.7342,
+          "score": 0.749,
           "confirmed": true
         },
         {
@@ -5129,21 +5129,7 @@
           "side": "support",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$12에 옵션 포지션이 많이 쌓여 있음 · OI 21,449 · 거래 10,208 · → 지지 후보 (단정 아님)",
-          "score": 0.6939,
-          "confirmed": false
-        },
-        {
-          "strike": 12.5,
-          "oi": 948,
-          "volume": 4250,
-          "voi": 4.483,
-          "type": "PUT",
-          "kind": "핵심 가격(테스트 중)",
-          "role": "testing",
-          "side": "at",
-          "basis": "옵션 포지션/거래 집중",
-          "meaning": "$12.5에 옵션 포지션이 많이 쌓여 있음 · OI 948 · 거래 4,250 · → 핵심 가격(테스트 중) (단정 아님)",
-          "score": 0.5261,
+          "score": 0.6803,
           "confirmed": false
         },
         {
@@ -5157,8 +5143,22 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$13에 옵션 포지션이 많이 쌓여 있음 · OI 1,810 · 거래 4,830 · → 돌파 실패 가능성 (단정 아님)",
-          "score": 0.4976,
+          "score": 0.5124,
           "confirmed": true
+        },
+        {
+          "strike": 12.5,
+          "oi": 948,
+          "volume": 4250,
+          "voi": 4.483,
+          "type": "PUT",
+          "kind": "지지 후보",
+          "role": "support_candidate",
+          "side": "support",
+          "basis": "옵션 포지션/거래 집중",
+          "meaning": "$12.5에 옵션 포지션이 많이 쌓여 있음 · OI 948 · 거래 4,250 · → 지지 후보 (단정 아님)",
+          "score": 0.5119,
+          "confirmed": false
         },
         {
           "strike": 14.0,
@@ -5171,7 +5171,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$14에 옵션 포지션이 많이 쌓여 있음 · OI 15,872 · 거래 7,860 · → 저항 후보 (단정 아님)",
-          "score": 0.4406,
+          "score": 0.4565,
           "confirmed": false
         },
         {
@@ -5185,7 +5185,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$13.5에 옵션 포지션이 많이 쌓여 있음 · OI 69 · 거래 1,565 · → 저항 후보 (단정 아님)",
-          "score": 0.4183,
+          "score": 0.4336,
           "confirmed": false
         },
         {
@@ -5199,7 +5199,21 @@
           "side": "support",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$11.5에 옵션 포지션이 많이 쌓여 있음 · OI 89 · 거래 592 · → 지지 후보 (단정 아님)",
-          "score": 0.3426,
+          "score": 0.3295,
+          "confirmed": false
+        },
+        {
+          "strike": 14.5,
+          "oi": 298,
+          "volume": 2013,
+          "voi": 6.755,
+          "type": "CALL",
+          "kind": "저항 후보",
+          "role": "resist_candidate",
+          "side": "resist",
+          "basis": "옵션 포지션/거래 집중",
+          "meaning": "$14.5에 옵션 포지션이 많이 쌓여 있음 · OI 298 · 거래 2,013 · → 저항 후보 (단정 아님)",
+          "score": 0.2347,
           "confirmed": false
         },
         {
@@ -5217,20 +5231,6 @@
           "confirmed": false
         },
         {
-          "strike": 14.5,
-          "oi": 298,
-          "volume": 2013,
-          "voi": 6.755,
-          "type": "CALL",
-          "kind": "저항 후보",
-          "role": "resist_candidate",
-          "side": "resist",
-          "basis": "옵션 포지션/거래 집중",
-          "meaning": "$14.5에 옵션 포지션이 많이 쌓여 있음 · OI 298 · 거래 2,013 · → 저항 후보 (단정 아님)",
-          "score": 0.2182,
-          "confirmed": false
-        },
-        {
           "strike": 11.0,
           "oi": 2340,
           "volume": 0,
@@ -5241,7 +5241,7 @@
           "side": "support",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$11에 옵션 포지션이 많이 쌓여 있음 · OI 2,340 · → 지지 후보 (단정 아님)",
-          "score": 0.1762,
+          "score": 0.1637,
           "confirmed": false
         },
         {
@@ -5283,7 +5283,7 @@
           "side": "resist",
           "basis": "옵션 포지션/거래 집중",
           "meaning": "$15에 옵션 포지션이 많이 쌓여 있음 · OI 4,460 · → 저항 후보 (단정 아님)",
-          "score": 0.0492,
+          "score": 0.0663,
           "confirmed": false
         },
         {
@@ -5304,67 +5304,67 @@
       "ranked": [
         {
           "strike": 13.0,
-          "score": 0.7342,
+          "score": 0.749,
           "label": "돌파 실패 가능성",
-          "dist_pct": 3.7,
+          "dist_pct": 2.9,
           "oi": 6177,
           "volume": 11311
         },
         {
           "strike": 12.0,
-          "score": 0.6939,
+          "score": 0.6803,
           "label": "지지 후보",
-          "dist_pct": 4.3,
+          "dist_pct": 5.0,
           "oi": 21449,
           "volume": 10208
         },
         {
-          "strike": 12.5,
-          "score": 0.5261,
-          "label": "핵심 가격(테스트 중)",
-          "dist_pct": 0.3,
-          "oi": 948,
-          "volume": 4250
-        },
-        {
           "strike": 13.0,
-          "score": 0.4976,
+          "score": 0.5124,
           "label": "돌파 실패 가능성",
-          "dist_pct": 3.7,
+          "dist_pct": 2.9,
           "oi": 1810,
           "volume": 4830
         },
         {
+          "strike": 12.5,
+          "score": 0.5119,
+          "label": "지지 후보",
+          "dist_pct": 1.0,
+          "oi": 948,
+          "volume": 4250
+        },
+        {
           "strike": 14.0,
-          "score": 0.4406,
+          "score": 0.4565,
           "label": "저항 후보",
-          "dist_pct": 11.6,
+          "dist_pct": 10.8,
           "oi": 15872,
           "volume": 7860
         },
         {
           "strike": 13.5,
-          "score": 0.4183,
+          "score": 0.4336,
           "label": "저항 후보",
-          "dist_pct": 7.7,
+          "dist_pct": 6.9,
           "oi": 69,
           "volume": 1565
         },
         {
           "strike": 11.5,
-          "score": 0.3426,
+          "score": 0.3295,
           "label": "지지 후보",
-          "dist_pct": 8.3,
+          "dist_pct": 8.9,
           "oi": 89,
           "volume": 592
         },
         {
-          "strike": 19.0,
-          "score": 0.2223,
+          "strike": 14.5,
+          "score": 0.2347,
           "label": "저항 후보",
-          "dist_pct": 51.5,
-          "oi": 3777,
-          "volume": 10854
+          "dist_pct": 14.8,
+          "oi": 298,
+          "volume": 2013
         }
       ],
       "expansion_up": {
@@ -5413,7 +5413,7 @@
         "side": "resist",
         "basis": "옵션 포지션/거래 집중",
         "meaning": "$13에 옵션 포지션이 많이 쌓여 있음 · OI 6,177 · 거래 11,311 · → 돌파 실패 가능성 (단정 아님)",
-        "score": 0.7342,
+        "score": 0.749,
         "confirmed": true
       }
     },
@@ -5457,19 +5457,19 @@
   "day_over_day": {
     "available": true,
     "prev_date": "2026-12-31",
-    "spot_change_pct": -2.41,
+    "spot_change_pct": -1.71,
     "volume_mult": 0.78,
     "sentiment_today": "변동성 확대 가능성",
     "sentiment_prev": "변동성 확대 가능성",
-    "band_delta_pp": -1.51,
+    "band_delta_pp": -1.59,
     "highlights": [
       "심리: 변동성 확대 가능성",
       "변동성 확대 가능성",
-      "예상 변동폭 13.23% → 11.72% (-1.51%p)"
+      "예상 변동폭 13.23% → 11.64% (-1.59%p)"
     ],
     "has_unusual": true,
     "prev_spot": 12.85,
-    "today_spot": 12.54,
+    "today_spot": 12.63,
     "volume_today": 120701,
     "volume_prev": 154089,
     "cpr_today": 1.817,
@@ -6342,31 +6342,16 @@
     "학습패턴": {
       "id": "breakout_volume_band_expand",
       "label": "핵심 관심가 돌파 + 거래량 급증 시 예상 범위 상단 확장 가능성",
-      "n": 118,
-      "n_evaluated": 78,
+      "n": 117,
+      "n_evaluated": 80,
       "hits": 34,
-      "fails": 44,
-      "unverified": 40,
-      "hit_rate": 0.4359,
+      "fails": 46,
+      "unverified": 37,
+      "hit_rate": 0.425,
       "min_samples": 8,
       "status": "candidate",
       "rank_delta": 0.0,
       "observations": [
-        {
-          "ticker": "IREN",
-          "date": "2026-10-23",
-          "prediction_date": "2026-10-22",
-          "result": "unverified",
-          "hit": false,
-          "setup": {
-            "break_level": 27.0,
-            "volume_spike": false,
-            "near_call_volume": 17392,
-            "band_upper": 28.93,
-            "actual_high": 26.47,
-            "result": "unverified"
-          }
-        },
         {
           "ticker": "IREN",
           "date": "2026-10-27",
@@ -6935,21 +6920,6 @@
             "band_upper": 15.33,
             "actual_high": 14.55,
             "result": "fail"
-          }
-        },
-        {
-          "ticker": "TSLA",
-          "date": "2026-10-23",
-          "prediction_date": "2026-10-22",
-          "result": "unverified",
-          "hit": false,
-          "setup": {
-            "break_level": 385.0,
-            "volume_spike": false,
-            "near_call_volume": 25932,
-            "band_upper": 394.86,
-            "actual_high": 377.32,
-            "result": "unverified"
           }
         },
         {
@@ -7523,18 +7493,18 @@
           }
         },
         {
-          "ticker": "SPCX",
-          "date": "2026-10-23",
-          "prediction_date": "2026-10-22",
-          "result": "unverified",
+          "ticker": "TSLA",
+          "date": "2027-01-01",
+          "prediction_date": "2026-12-31",
+          "result": "fail",
           "hit": false,
           "setup": {
-            "break_level": 157.5,
+            "break_level": 390.0,
             "volume_spike": false,
             "near_call_volume": 0,
-            "band_upper": 162.75,
-            "actual_high": 149.75,
-            "result": "unverified"
+            "band_upper": 397.69,
+            "actual_high": 393.19,
+            "result": "fail"
           }
         },
         {
@@ -8108,6 +8078,21 @@
           }
         },
         {
+          "ticker": "SPCX",
+          "date": "2027-01-01",
+          "prediction_date": "2026-12-31",
+          "result": "fail",
+          "hit": false,
+          "setup": {
+            "break_level": 152.5,
+            "volume_spike": false,
+            "near_call_volume": 46530,
+            "band_upper": 154.87,
+            "actual_high": 153.04,
+            "result": "fail"
+          }
+        },
+        {
           "ticker": "IREN",
           "date": "2027-01-01",
           "prediction_date": "2026-12-31",
@@ -8163,7 +8148,7 @@
     "borrow_availability": null,
     "borrow_note": "ORTEX_API_KEY 미설정 — Borrow Fee 미연동",
     "borrow_available": false,
-    "price_change_pct": -3.83,
+    "price_change_pct": -3.14,
     "volume_mult": 0.78,
     "borrow_fee_7d_change": null,
     "borrow_availability_7d_change": null,
@@ -8186,19 +8171,19 @@
     "earnings": null,
     "news": [],
     "price": {
-      "change_pct": -3.83,
+      "change_pct": -3.14,
       "abnormal": false,
       "note": null
     },
     "options_reaction": null,
     "next_session": {
-      "reference_spot": 12.54,
-      "session": "extended",
-      "market_session": "premarket",
+      "reference_spot": 12.63,
+      "session": "regular",
+      "market_session": "closed",
       "section_title": "🔮 시나리오 (가능성 순)",
       "when_phrase": "개장 후",
       "gap_note": null,
-      "nearest_support": 12.0,
+      "nearest_support": 12.5,
       "nearest_resistance": 13.0,
       "strong_support": null,
       "strong_resistance": null,
@@ -8206,45 +8191,49 @@
       "strong_resistance_meta": null,
       "reclaim_level": null,
       "band": [
-        11.07,
-        14.01
+        11.16,
+        14.1
       ],
-      "band_pct": 11.72,
+      "band_pct": 11.64,
       "context": null,
       "scenarios": [
         {
           "name": "1. 횡보·되돌림 (가장 유력)",
-          "condition": "개장 후 $12~$13 박스 (현재 $12.54에서 4% 아래~현재 $12.54에서 4% 위)",
+          "condition": "개장 후 $12.5~$13 박스 (바로 아래~현재 $12.63에서 3% 위)",
           "watch": "급락 직후 흔한 패턴 — 위·아래 먼저 깨는 쪽을 본다.",
-          "evidence": "옵션 근거: 풋 OI 21,449 · 1/15 만기 · 관심(상대적 밀집, 지지 단정 아님) · 콜 OI 6,177 · 1/8 만기 · 관심 가격으로 기록",
+          "evidence": "옵션 근거: 풋 OI 948 · 1/8 만기 · 관심 가격으로 기록 · 콜 OI 6,177 · 1/8 만기 · 관심 가격으로 기록",
           "confidence_note": null
         },
         {
           "name": "2. 하락 지속",
-          "condition": "개장 후 $12 깨지면 → $12 시험 (현재 $12.54에서 4% 아래)",
-          "watch": "$12(풋 OI 21,449 · 1/15 만기 · 관심(상대적 밀집, 지지 단정 아님)) 이탈 시 추가 하락. ※ $12는 2차 관심",
+          "condition": "개장 후 $12.5 깨지면 → $12 시험 (바로 아래)",
+          "watch": "$12.5(풋 OI 948 · 1/8 만기 · 관심 가격으로 기록) 이탈 시 추가 하락. ※ $12는 2차 관심",
           "evidence": "옵션 근거: 풋 OI 21,449 · 1/15 만기 · 관심(상대적 밀집, 지지 단정 아님)",
           "confidence_note": null
         },
         {
           "name": "3. 반등",
-          "condition": "개장 후 $13 회복 (현재 $12.54에서 4% 위)",
-          "watch": "돌파 유지 시 위쪽 관심. 같은 조건이면 $14~$16 확장은 학습 후보(표본 118/8, 가중치 미반영).",
+          "condition": "개장 후 $13 회복 (현재 $12.63에서 3% 위)",
+          "watch": "돌파 유지 시 위쪽 관심. 같은 조건이면 $14~$16 확장은 학습 후보(표본 117/8, 가중치 미반영).",
           "evidence": "옵션 근거: 콜 OI 6,177 · 1/8 만기 · 관심 가격으로 기록",
           "confidence_note": "학습 후보"
         }
       ],
       "checkpoints": [
         {
-          "text": "$12 유지 여부 — 깨지면 추가 하락",
-          "why": "풋 OI 21,449 · 1/15 만기 · 관심(상대적 밀집, 지지 단정 아님)"
+          "text": "$12.5 유지 여부 — 깨지면 추가 하락",
+          "why": "풋 OI 948 · 1/8 만기 · 관심 가격으로 기록"
         },
         {
           "text": "$13 회복 여부 — 반등 확인",
           "why": "콜 OI 6,177 · 1/8 만기 · 관심 가격으로 기록"
+        },
+        {
+          "text": "$12 — 1차 지지 깨질 때 2차 관심",
+          "why": "풋 OI 21,449 · 1/15 만기 · 관심(상대적 밀집, 지지 단정 아님)"
         }
       ],
-      "action_hint": "$12 유지 여부 — 깨지면 추가 하락 / $13 회복 여부 — 반등 확인",
+      "action_hint": "$12.5 유지 여부 — 깨지면 추가 하락 / $13 회복 여부 — 반등 확인 / $12 — 1차 지지 깨질 때 2차 관심",
       "expansion_up": {
         "break_level": 13.0,
         "zone": [
@@ -8339,13 +8328,6 @@
         "how": "V/OI 6.7",
         "score": 6652.0,
         "dist_pct": 8.95
-      },
-      {
-        "strike": 11.0,
-        "side": "PUT",
-        "how": "OI 밀집 2,340",
-        "score": 2340.0,
-        "dist_pct": 12.91
       }
     ],
     "oi_trusted": true,
@@ -8355,7 +8337,7 @@
     "available": true,
     "ticker": "IREN",
     "date": "2027-01-01",
-    "spot": 12.54,
+    "spot": 12.63,
     "role": "this_week",
     "expiry": "2027-01-08",
     "premium": "high",
@@ -8363,7 +8345,7 @@
     "seller_stance": "sellers",
     "tilt": "none",
     "features": {
-      "atm_iv": 1.0104,
+      "atm_iv": 1.0801,
       "band_pct": 12.0,
       "cpr": 1.449,
       "call_vol": 29455,
@@ -8428,8 +8410,8 @@
         "id": "iv_skew",
         "direction": null,
         "detail": {
-          "call_iv": 1.0117,
-          "put_iv": 1.0156
+          "call_iv": 1.082,
+          "put_iv": 1.0859
         }
       },
       {
@@ -8452,7 +8434,7 @@
         "put_volume": 20325,
         "call_oi": 31103,
         "put_oi": 16070,
-        "atm_iv": 1.01042080078125,
+        "atm_iv": 1.0800827246093752,
         "band_pct": 12.0
       },
       "next_week": {
@@ -8461,7 +8443,7 @@
         "put_volume": 17050,
         "call_oi": 797990,
         "put_oi": 347685,
-        "atm_iv": 1.0761764941406249,
+        "atm_iv": 1.1132856835937501,
         "band_pct": 17.0
       },
       "monthly": {
@@ -8470,7 +8452,7 @@
         "put_volume": 5473,
         "call_oi": 161477,
         "put_oi": 94029,
-        "atm_iv": 1.2014200085449218,
+        "atm_iv": 1.2136269787597656,
         "band_pct": 35.0
       }
     },
