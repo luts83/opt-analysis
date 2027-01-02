@@ -1,0 +1,139 @@
+{
+  "ticker": "SPCX",
+  "week_ending": "2027-01-01",
+  "week_start": "2026-12-28",
+  "generated_at": "2027-01-02T12:00:17",
+  "partial": true,
+  "prediction": {
+    "from_date": "2026-12-29",
+    "expiry": "2026-12-30",
+    "spot": 154.47,
+    "band_lower": 151.16,
+    "band_upper": 157.78,
+    "band_pct": 2.14,
+    "resistance": 160.0,
+    "support": 152.5,
+    "sentiment": "변동성 확대 가능성"
+  },
+  "actual_ohlc": {
+    "open": 155.31,
+    "high": 159.05,
+    "low": 148.19,
+    "close": 152.34,
+    "days": 4,
+    "return_pct": -1.91
+  },
+  "results": {
+    "band": {
+      "predicted": [
+        151.16,
+        157.78
+      ],
+      "actual": [
+        148.19,
+        159.05
+      ],
+      "contained": false,
+      "ratio": 1.64,
+      "score": 36,
+      "label": "과소평가 (실제 변동폭이 예상의 164%)"
+    },
+    "resistance": {
+      "predicted": 160.0,
+      "actual_high": 159.05,
+      "score": 70,
+      "label": "저항선 근접 (고가가 예상의 99% 도달)",
+      "status": "NEAR"
+    },
+    "support": {
+      "predicted": 152.5,
+      "actual_low": 148.19,
+      "score": 0,
+      "label": "지지선 이탈 (실제 저가 $148.19 ≤ 예상 $152.5)",
+      "status": "FAIL"
+    },
+    "direction": {
+      "predicted_sentiment": "변동성 확대 가능성",
+      "weekly_return_pct": -1.91,
+      "match": null,
+      "score": null,
+      "status": "UNVERIFIED",
+      "label": "특수국면 채점제외 (변동성 확대 가능성, 일일 -1.9%) — |수익률|만으로 PASS하지 않음"
+    },
+    "grade": {
+      "score": 35,
+      "grade": "F",
+      "passes": 1,
+      "fails": 2,
+      "skipped_unverified": 1
+    }
+  },
+  "direction": {
+    "available": true,
+    "facts": {
+      "available": true,
+      "open": 154.47,
+      "close": 152.34,
+      "high": 154.5,
+      "low": 151.0,
+      "return_pct": -1.38,
+      "n_days": 4,
+      "start_regime": "상승추세",
+      "end_regime": "상승추세",
+      "end_regime_code": "uptrend",
+      "end_drawdown_pct": -1.81,
+      "end_slope_pct": 14.04,
+      "end_below_ma": false,
+      "end_ma": 145.42,
+      "flipped": false,
+      "end_reg": {
+        "available": true,
+        "regime": "uptrend",
+        "regime_ko": "상승추세",
+        "slope_pct": 14.04,
+        "drawdown_pct": -1.81,
+        "peak": 155.15,
+        "last": 152.34,
+        "ma": 145.42,
+        "below_ma": false,
+        "down_days_5": 2,
+        "flags": [],
+        "lookback": 20
+      }
+    },
+    "freq": {
+      "available": true,
+      "n": 26,
+      "fwd_days": 5,
+      "regime": "uptrend",
+      "dd_bucket": "dd0",
+      "pct_down": 38.5,
+      "pct_up": 50.0,
+      "pct_flat": 11.5,
+      "avg_return_pct": 1.02,
+      "direction_hint": "혼조·보류"
+    },
+    "spy": {
+      "available": true,
+      "regime": "sideways",
+      "regime_ko": "횡보",
+      "slope_pct": -1.81,
+      "drawdown_pct": -2.27,
+      "peak": 740.23,
+      "last": 723.41,
+      "ma": 720.61,
+      "below_ma": false,
+      "down_days_5": 4,
+      "flags": [
+        "최근5일 중 4일 약세"
+      ],
+      "lookback": 20,
+      "ticker": "SPY",
+      "asof": "2026-12-31",
+      "spot": 723.4099731445312
+    },
+    "lessons": []
+  },
+  "narrative": "🧭 SPCX 주간 방향 · 2027-01-01\n\n① 이번 주 가격\n· 4일 · $154.47→$152.34 (-1.4%) · 고 $154.5 / 저 $151\n· 레짐: 상승추세 (기울기 14.04% · 고점대비 -1.81%)\n\n② 시장 맥락\n· SPY: 횡보 (기울기 -1.81%)\n· 동조 특이 없음\n\n③ 방향 판단 (과거 동조건 빈도)\n· 동일 레짐·낙폭 버킷 이후 5거래일: 하락 38.5% / 상승 50.0% (표본 26)\n· 평균 수익률 +1.0% → 혼조·보류\n· ※ 과거 빈도이며 미래 확률이 아님\n\n④ 무효화 조건\n· 무효화: 종가가 20일 평균($145.42) 아래 마감\n\n⑤ 이번 주 옵션에서 확인된 것\n· 강한 옵션↔가격 매칭 기록 없음\n\n⚠️ 관측·빈도 기록 · 투자 조언 아님",
+  "narrative_source": "direction"
+}
